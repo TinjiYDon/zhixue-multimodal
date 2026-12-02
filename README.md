@@ -50,3 +50,7 @@ docs/
 ## 技术栈
 
 FastAPI · Vue 3 · UniApp · PostgreSQL · Redis · MinIO · WhisperX/RAG（规划）
+
+## 许可 License
+
+本项目以 [MIT License](LICENSE) 开源：可自由使用、修改、分发，需保留版权与许可声明。
