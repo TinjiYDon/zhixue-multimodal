@@ -1,0 +1,5 @@
+- insert:
+    - id: zhixue-classroom
+      name: '@zhixue/dsh-classroom'
+      config:
+        mode: local

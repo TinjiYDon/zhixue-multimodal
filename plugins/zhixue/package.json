@@ -1,0 +1,33 @@
+{
+  "name": "@zhixue/dsh-classroom",
+  "version": "0.6.0",
+  "type": "module",
+  "exports": "./index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale",
+    "README.md",
+    "frame.js",
+    "panel.js",
+    "studio.css",
+    "library.js",
+    "import_video.py",
+    "importer.js",
+    "setup.ps1",
+    "player.js",
+    "video.js"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  },
+  "private": true
+}

@@ -1,0 +1,21 @@
+{
+  "id": "orbits",
+  "title": "合成课堂 · 椭圆轨道",
+  "duration_sec": 20,
+  "cues": [
+    {
+      "t_start": 0,
+      "t_end": 6,
+      "text": "行星沿椭圆轨道绕太阳运动。"
+    }
+  ],
+  "slides": [
+    {
+      "page": 1,
+      "t_start": 0,
+      "t_end": 20,
+      "title": "轨道",
+      "image": "page.png"
+    }
+  ]
+}
