@@ -1,0 +1,86 @@
+{
+  "long_clip": "long_course",
+  "every_sec": 25.0,
+  "total_duration_sec": 3897.09,
+  "new_pages": {
+    "n_pages": 158,
+    "page_range": [
+      100,
+      257
+    ],
+    "covered_sec": 3887.09,
+    "coverage_ratio": 0.9974,
+    "avg_sec_per_page": 24.6,
+    "files": [
+      "scenes_full.json",
+      "scenes_full_union.json"
+    ]
+  },
+  "old_pages": {
+    "n_pages": 23,
+    "page_range": [
+      7,
+      29
+    ],
+    "covered_sec": 1469.14,
+    "coverage_ratio": 0.377
+  },
+  "coverage_gain": {
+    "pages": "23 → 181",
+    "covered_sec": "1469 → 3887",
+    "ratio": "37.7% → 99.7%"
+  },
+  "per_lecture": {
+    "lec_p1": {
+      "n_pages": 32,
+      "offset": 0.0,
+      "duration": 789.25,
+      "t_range": [
+        2.0,
+        789.25
+      ]
+    },
+    "lec_p6": {
+      "n_pages": 51,
+      "offset": 789.25,
+      "duration": 1261.53,
+      "t_range": [
+        791.25,
+        2050.78
+      ]
+    },
+    "lec_p7": {
+      "n_pages": 36,
+      "offset": 2050.78,
+      "duration": 886.27,
+      "t_range": [
+        2052.78,
+        2937.05
+      ]
+    },
+    "lec_p8": {
+      "n_pages": 11,
+      "offset": 2937.05,
+      "duration": 269.14,
+      "t_range": [
+        2939.05,
+        3206.19
+      ]
+    },
+    "lec_p10": {
+      "n_pages": 28,
+      "offset": 3206.19,
+      "duration": 690.9,
+      "t_range": [
+        3208.19,
+        3897.09
+      ]
+    }
+  },
+  "ocr_stats": {
+    "frames": 158,
+    "frames_with_text": 147,
+    "chars": 13758
+  },
+  "note": "page 1—29 为原 5min 片段注解页（保留编号）；page 100+ 为全片每 25s 抽帧 OCR 页；页内 bullets/summary 复用 scene_digest 的 ASR+OCR 抽取式概括"
+}

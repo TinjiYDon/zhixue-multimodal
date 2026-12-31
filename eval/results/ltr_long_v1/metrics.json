@@ -1,0 +1,98 @@
+{
+  "data": "ceqa_v0_6 + long/ceqa_long",
+  "train": {
+    "v06_dev": 73,
+    "long_dev": 47
+  },
+  "test": {
+    "v06_test": {
+      "name": "v06_test",
+      "n": 131,
+      "pool_recall": 1.0,
+      "baseline": {
+        "n": 131,
+        "hit8": 0.8779,
+        "ecr": 0.8702,
+        "tiou": 0.5494,
+        "tiou_hit": 0.7481,
+        "pageacc": 0.2672,
+        "mrr": 0.7056
+      },
+      "pool_fixed": {
+        "n": 131,
+        "hit8": 0.8779,
+        "ecr": 0.8702,
+        "tiou": 0.5494,
+        "tiou_hit": 0.7481,
+        "pageacc": 0.2672,
+        "mrr": 0.7056
+      },
+      "ltr": {
+        "n": 131,
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4656,
+        "tiou_hit": 0.5802,
+        "pageacc": 0.6031,
+        "mrr": 0.7941
+      }
+    },
+    "long_test": {
+      "name": "long_test",
+      "n": 55,
+      "pool_recall": 0.9636,
+      "baseline": {
+        "n": 55,
+        "hit8": 0.5455,
+        "ecr": 0.5364,
+        "tiou": 0.321,
+        "tiou_hit": 0.5455,
+        "pageacc": 0.0,
+        "mrr": 0.3699
+      },
+      "pool_fixed": {
+        "n": 55,
+        "hit8": 0.5455,
+        "ecr": 0.5364,
+        "tiou": 0.321,
+        "tiou_hit": 0.5455,
+        "pageacc": 0.0,
+        "mrr": 0.3699
+      },
+      "ltr": {
+        "n": 55,
+        "hit8": 0.2727,
+        "ecr": 0.2727,
+        "tiou": 0.1637,
+        "tiou_hit": 0.2727,
+        "pageacc": 0.0,
+        "mrr": 0.1317
+      }
+    }
+  },
+  "feature_weights": {
+    "fused": 0.26071,
+    "lex": 0.26071,
+    "cos": 0.0,
+    "is_asr": 0.25617,
+    "is_page": -0.25617,
+    "lex_x_page": 0.16974,
+    "lex_x_asr": 0.16424,
+    "fused_rank": -0.06293,
+    "lex_rank": -0.06293,
+    "t_start_rel": -0.33,
+    "t_end_rel": -0.28277,
+    "span_rel": 0.41571,
+    "from_end": 0.28277,
+    "text_len_log": 0.12555,
+    "q_len": 0.0,
+    "q_bigram_cov": -0.10506,
+    "q_token_cov": 0.20469,
+    "time_intent": 0.0,
+    "page_intent": 0.0,
+    "modal_intent": 0.0,
+    "time_x_center": -0.16236,
+    "page_x_page": -0.24009,
+    "expanded": -0.17091
+  }
+}

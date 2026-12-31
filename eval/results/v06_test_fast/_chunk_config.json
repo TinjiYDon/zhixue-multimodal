@@ -1,0 +1,12 @@
+{
+  "dataset": "C:\\Users\\lenovo\\Desktop\\大创 zhixue\\zhixue-multimodal\\data\\ceqa\\ceqa_v0_6.jsonl",
+  "split": "test",
+  "clips": [],
+  "seed": 42,
+  "scenes": null,
+  "transcripts_dirs": [],
+  "systems": [
+    "b5_llm_hybrid",
+    "b5_llm_hybrid_frr"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "kind": "auto_constructed_retrieval_probe",
+  "purpose": "评估后段（每讲 300s 之后）检索召回与时间/页定位；不用于答案质量结论",
+  "n_items": 48,
+  "task_type": {
+    "FQ": 16,
+    "TQ": 32
+  },
+  "per_lecture": {
+    "lec_p1": 12,
+    "lec_p6": 12,
+    "lec_p7": 12,
+    "lec_p8": 0,
+    "lec_p10": 12
+  },
+  "total_duration_sec": 3897.09,
+  "start_after_sec": 300.0,
+  "templates": {
+    "FQ": "课程在讲解「{X}」时，还说了什么？（gold = 同 segment 另一分句）",
+    "TQ": "课程在什么时候讲到「{X}」？（gold = segment 绝对时间区间）"
+  },
+  "evidence": "abs time = 讲偏移 + 局部时间；page = 覆盖该时间的 scenes_full 页（page>=100）",
+  "split": "全部 test",
+  "note": "自动构造，仅评检索/定位（ECR/tIoU/PageAcc），query 含 segment 原话片段，AnsAcc 不代表真实答题质量"
+}

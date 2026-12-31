@@ -1,0 +1,371 @@
+{
+ "system": "b5_prf",
+ "kind": "v06",
+ "cfg": {},
+ "splits": {
+  "dev": {
+   "split": "dev",
+   "n": 83,
+   "char_f1_before": 0.061161819205519,
+   "char_f1_after": 0.33592737617541096,
+   "pred_len_median_before": 161,
+   "pred_len_median_after": 10,
+   "per_type": {
+    "FQ": {
+     "n": 25,
+     "repo_ans": {
+      "before": 9,
+      "after": 2
+     },
+     "cap_ans": {
+      "before": 0,
+      "after": 1
+     },
+     "repo_task": {
+      "before": 9,
+      "after": 2
+     },
+     "cap_task": {
+      "before": 0,
+      "after": 1
+     },
+     "cap_task_notq": {
+      "before": 0,
+      "after": 1
+     }
+    },
+    "TQ": {
+     "n": 22,
+     "repo_ans": {
+      "before": 0,
+      "after": 18
+     },
+     "cap_ans": {
+      "before": 0,
+      "after": 18
+     },
+     "repo_task": {
+      "before": 19,
+      "after": 20
+     },
+     "cap_task": {
+      "before": 19,
+      "after": 20
+     },
+     "cap_task_notq": {
+      "before": 0,
+      "after": 18
+     }
+    },
+    "CMQ": {
+     "n": 18,
+     "repo_ans": {
+      "before": 4,
+      "after": 3
+     },
+     "cap_ans": {
+      "before": 0,
+      "after": 3
+     },
+     "repo_task": {
+      "before": 4,
+      "after": 3
+     },
+     "cap_task": {
+      "before": 0,
+      "after": 3
+     },
+     "cap_task_notq": {
+      "before": 0,
+      "after": 3
+     }
+    },
+    "MQ": {
+     "n": 8,
+     "repo_ans": {
+      "before": 0,
+      "after": 0
+     },
+     "cap_ans": {
+      "before": 0,
+      "after": 0
+     },
+     "repo_task": {
+      "before": 0,
+      "after": 0
+     },
+     "cap_task": {
+      "before": 0,
+      "after": 0
+     },
+     "cap_task_notq": {
+      "before": 0,
+      "after": 0
+     }
+    },
+    "UQ": {
+     "n": 10,
+     "repo_ans": {
+      "before": 0,
+      "after": 0
+     },
+     "cap_ans": {
+      "before": 0,
+      "after": 0
+     },
+     "repo_task": {
+      "before": 0,
+      "after": 0
+     },
+     "cap_task": {
+      "before": 0,
+      "after": 0
+     },
+     "cap_task_notq": {
+      "before": 0,
+      "after": 0
+     }
+    }
+   },
+   "paired": {
+    "repo_ans": {
+     "delta": 0.12048192771084337,
+     "ci_low": 0.0,
+     "ci_high": 0.24096385542168675,
+     "n_pairs": 83,
+     "mcnemar_p": 0.08715855330228806,
+     "gained": 19,
+     "lost": 9
+    },
+    "cap_ans": {
+     "delta": 0.26506024096385544,
+     "ci_low": 0.18072289156626506,
+     "ci_high": 0.3614457831325301,
+     "n_pairs": 83,
+     "mcnemar_p": 4.76837158203125e-07,
+     "gained": 22,
+     "lost": 0
+    },
+    "repo_task": {
+     "delta": -0.08433734939759036,
+     "ci_low": -0.1566265060240964,
+     "ci_high": -0.012048192771084338,
+     "n_pairs": 83,
+     "mcnemar_p": 0.0654296875,
+     "gained": 2,
+     "lost": 9
+    },
+    "cap_task": {
+     "delta": 0.060240963855421686,
+     "ci_low": 0.012048192771084338,
+     "ci_high": 0.12048192771084337,
+     "n_pairs": 83,
+     "mcnemar_p": 0.0625,
+     "gained": 5,
+     "lost": 0
+    },
+    "cap_task_notq": {
+     "delta": 0.26506024096385544,
+     "ci_low": 0.18072289156626506,
+     "ci_high": 0.3614457831325301,
+     "n_pairs": 83,
+     "mcnemar_p": 4.76837158203125e-07,
+     "gained": 22,
+     "lost": 0
+    }
+   },
+   "repo_ans_before": 0.1566265060240964,
+   "repo_ans_after": 0.27710843373493976,
+   "cap_ans_before": 0.0,
+   "cap_ans_after": 0.26506024096385544,
+   "repo_task_before": 0.3855421686746988,
+   "repo_task_after": 0.30120481927710846,
+   "cap_task_before": 0.2289156626506024,
+   "cap_task_after": 0.2891566265060241,
+   "cap_task_notq_before": 0.0,
+   "cap_task_notq_after": 0.26506024096385544
+  },
+  "test": {
+   "split": "test",
+   "n": 157,
+   "char_f1_before": 0.07019107706572866,
+   "char_f1_after": 0.2552272949529575,
+   "pred_len_median_before": 160,
+   "pred_len_median_after": 9,
+   "per_type": {
+    "FQ": {
+     "n": 47,
+     "repo_ans": {
+      "before": 5,
+      "after": 3
+     },
+     "cap_ans": {
+      "before": 0,
+      "after": 3
+     },
+     "repo_task": {
+      "before": 5,
+      "after": 3
+     },
+     "cap_task": {
+      "before": 0,
+      "after": 3
+     },
+     "cap_task_notq": {
+      "before": 0,
+      "after": 3
+     }
+    },
+    "TQ": {
+     "n": 38,
+     "repo_ans": {
+      "before": 0,
+      "after": 25
+     },
+     "cap_ans": {
+      "before": 0,
+      "after": 25
+     },
+     "repo_task": {
+      "before": 31,
+      "after": 32
+     },
+     "cap_task": {
+      "before": 31,
+      "after": 32
+     },
+     "cap_task_notq": {
+      "before": 0,
+      "after": 25
+     }
+    },
+    "CMQ": {
+     "n": 30,
+     "repo_ans": {
+      "before": 9,
+      "after": 2
+     },
+     "cap_ans": {
+      "before": 0,
+      "after": 2
+     },
+     "repo_task": {
+      "before": 9,
+      "after": 2
+     },
+     "cap_task": {
+      "before": 0,
+      "after": 2
+     },
+     "cap_task_notq": {
+      "before": 0,
+      "after": 2
+     }
+    },
+    "MQ": {
+     "n": 16,
+     "repo_ans": {
+      "before": 0,
+      "after": 0
+     },
+     "cap_ans": {
+      "before": 0,
+      "after": 0
+     },
+     "repo_task": {
+      "before": 0,
+      "after": 0
+     },
+     "cap_task": {
+      "before": 0,
+      "after": 0
+     },
+     "cap_task_notq": {
+      "before": 0,
+      "after": 0
+     }
+    },
+    "UQ": {
+     "n": 26,
+     "repo_ans": {
+      "before": 0,
+      "after": 0
+     },
+     "cap_ans": {
+      "before": 0,
+      "after": 0
+     },
+     "repo_task": {
+      "before": 0,
+      "after": 0
+     },
+     "cap_task": {
+      "before": 0,
+      "after": 0
+     },
+     "cap_task_notq": {
+      "before": 0,
+      "after": 0
+     }
+    }
+   },
+   "paired": {
+    "repo_ans": {
+     "delta": 0.10191082802547771,
+     "ci_low": 0.025477707006369428,
+     "ci_high": 0.17850318471337492,
+     "n_pairs": 157,
+     "mcnemar_p": 0.013852965261321515,
+     "gained": 27,
+     "lost": 11
+    },
+    "cap_ans": {
+     "delta": 0.1910828025477707,
+     "ci_low": 0.1337579617834395,
+     "ci_high": 0.25477707006369427,
+     "n_pairs": 157,
+     "mcnemar_p": 1.862645149230957e-09,
+     "gained": 30,
+     "lost": 0
+    },
+    "repo_task": {
+     "delta": -0.050955414012738856,
+     "ci_low": -0.10191082802547771,
+     "ci_high": -0.006369426751592357,
+     "n_pairs": 157,
+     "mcnemar_p": 0.057373046875,
+     "gained": 3,
+     "lost": 11
+    },
+    "cap_task": {
+     "delta": 0.03821656050955414,
+     "ci_low": 0.012738853503184714,
+     "ci_high": 0.07006369426751592,
+     "n_pairs": 157,
+     "mcnemar_p": 0.03125,
+     "gained": 6,
+     "lost": 0
+    },
+    "cap_task_notq": {
+     "delta": 0.1910828025477707,
+     "ci_low": 0.1337579617834395,
+     "ci_high": 0.25477707006369427,
+     "n_pairs": 157,
+     "mcnemar_p": 1.862645149230957e-09,
+     "gained": 30,
+     "lost": 0
+    }
+   },
+   "repo_ans_before": 0.08917197452229299,
+   "repo_ans_after": 0.1910828025477707,
+   "cap_ans_before": 0.0,
+   "cap_ans_after": 0.1910828025477707,
+   "repo_task_before": 0.28662420382165604,
+   "repo_task_after": 0.2356687898089172,
+   "cap_task_before": 0.19745222929936307,
+   "cap_task_after": 0.2356687898089172,
+   "cap_task_notq_before": 0.0,
+   "cap_task_notq_after": 0.1910828025477707
+  }
+ }
+}

@@ -25,3 +25,6 @@ Thumbs.db
 # Uploads / local data (runtime)
 backend/storage/
 *.sqlite3
+
+# Eval caches (generated: embedding vectors)
+eval/cache/

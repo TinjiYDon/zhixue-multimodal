@@ -1,0 +1,284 @@
+{
+ "generated_at": "2026-11-13T12:42:30+08:00",
+ "generator": "data/ceqa/expanded/build_expanded_v2.py",
+ "source": "data/ceqa/expanded/ceqa_expanded_auto.jsonl",
+ "output": "data/ceqa/expanded/ceqa_expanded_v2.jsonl",
+ "policy": {
+  "max_window_sec": 60.0,
+  "min_window_sec": 3.0,
+  "support": "strict only",
+  "near_dup_jaccard": 0.7,
+  "drop_task_types": [
+   "TQ"
+  ],
+  "reason": "TQ 是模板自指（答案=证据窗起点），无监督价值；FQ 需逐字可证、窗宽可控、且与评测集不近重复"
+ },
+ "n_input": 459,
+ "n_kept": 47,
+ "n_dropped": 412,
+ "per_type": {
+  "FQ": {
+   "n_input": 143,
+   "n_kept": 47,
+   "kept_pct": 32.9
+  },
+  "TQ": {
+   "n_input": 316,
+   "n_kept": 0,
+   "kept_pct": 0.0
+  }
+ },
+ "pages_not_in_canonical": [],
+ "kept_task_types": {
+  "FQ": 47
+ },
+ "drop_reasons": {
+  "support_lenient": 30,
+  "tq_self_referential": 316,
+  "support_unsupported": 380,
+  "window_too_narrow": 85
+ },
+ "dropped_sample": [
+  {
+   "id": "expand-0004",
+   "reasons": [
+    "support_lenient"
+   ]
+  },
+  {
+   "id": "expand-0005",
+   "reasons": [
+    "support_lenient"
+   ]
+  },
+  {
+   "id": "expand-0006",
+   "reasons": [
+    "support_lenient"
+   ]
+  },
+  {
+   "id": "expand-0007",
+   "reasons": [
+    "support_lenient"
+   ]
+  },
+  {
+   "id": "expand-0009",
+   "reasons": [
+    "support_lenient"
+   ]
+  },
+  {
+   "id": "expand-0011",
+   "reasons": [
+    "tq_self_referential",
+    "support_unsupported"
+   ]
+  },
+  {
+   "id": "expand-0013",
+   "reasons": [
+    "support_lenient"
+   ]
+  },
+  {
+   "id": "expand-0014",
+   "reasons": [
+    "support_unsupported"
+   ]
+  },
+  {
+   "id": "expand-0015",
+   "reasons": [
+    "support_unsupported"
+   ]
+  },
+  {
+   "id": "expand-0016",
+   "reasons": [
+    "support_unsupported"
+   ]
+  },
+  {
+   "id": "expand-0017",
+   "reasons": [
+    "support_unsupported"
+   ]
+  },
+  {
+   "id": "expand-0018",
+   "reasons": [
+    "support_unsupported"
+   ]
+  },
+  {
+   "id": "expand-0019",
+   "reasons": [
+    "support_unsupported"
+   ]
+  },
+  {
+   "id": "expand-0020",
+   "reasons": [
+    "support_unsupported"
+   ]
+  },
+  {
+   "id": "expand-0021",
+   "reasons": [
+    "tq_self_referential",
+    "support_unsupported"
+   ]
+  },
+  {
+   "id": "expand-0022",
+   "reasons": [
+    "tq_self_referential",
+    "support_unsupported"
+   ]
+  },
+  {
+   "id": "expand-0023",
+   "reasons": [
+    "tq_self_referential",
+    "support_unsupported"
+   ]
+  },
+  {
+   "id": "expand-0024",
+   "reasons": [
+    "support_unsupported"
+   ]
+  },
+  {
+   "id": "expand-0025",
+   "reasons": [
+    "tq_self_referential",
+    "support_unsupported"
+   ]
+  },
+  {
+   "id": "expand-0026",
+   "reasons": [
+    "support_unsupported"
+   ]
+  },
+  {
+   "id": "expand-0027",
+   "reasons": [
+    "support_unsupported"
+   ]
+  },
+  {
+   "id": "expand-0028",
+   "reasons": [
+    "support_unsupported"
+   ]
+  },
+  {
+   "id": "expand-0029",
+   "reasons": [
+    "tq_self_referential",
+    "support_unsupported"
+   ]
+  },
+  {
+   "id": "expand-0030",
+   "reasons": [
+    "tq_self_referential",
+    "support_unsupported"
+   ]
+  },
+  {
+   "id": "expand-0031",
+   "reasons": [
+    "support_unsupported"
+   ]
+  },
+  {
+   "id": "expand-0032",
+   "reasons": [
+    "tq_self_referential",
+    "support_unsupported"
+   ]
+  },
+  {
+   "id": "expand-0033",
+   "reasons": [
+    "tq_self_referential",
+    "support_unsupported"
+   ]
+  },
+  {
+   "id": "expand-0034",
+   "reasons": [
+    "tq_self_referential",
+    "support_unsupported"
+   ]
+  },
+  {
+   "id": "expand-0035",
+   "reasons": [
+    "tq_self_referential",
+    "support_unsupported"
+   ]
+  },
+  {
+   "id": "expand-0036",
+   "reasons": [
+    "tq_self_referential",
+    "support_unsupported"
+   ]
+  }
+ ],
+ "kept_ids": [
+  "expand-0001",
+  "expand-0002",
+  "expand-0003",
+  "expand-0008",
+  "expand-0010",
+  "expand-0012",
+  "expand-0111",
+  "expand-0115",
+  "expand-0118",
+  "expand-0224",
+  "expand-0225",
+  "expand-0226",
+  "expand-0227",
+  "expand-0228",
+  "expand-0233",
+  "expand-0234",
+  "expand-0235",
+  "expand-0236",
+  "expand-0237",
+  "expand-0238",
+  "expand-0239",
+  "expand-0330",
+  "expand-0331",
+  "expand-0335",
+  "expand-0336",
+  "expand-0337",
+  "expand-0338",
+  "expand-0339",
+  "expand-0341",
+  "expand-0342",
+  "expand-0346",
+  "expand-0347",
+  "expand-0348",
+  "expand-0353",
+  "expand-0355",
+  "expand-0362",
+  "expand-0365",
+  "expand-0368",
+  "expand-0369",
+  "expand-0370",
+  "expand-0374",
+  "expand-0375",
+  "expand-0376",
+  "expand-0378",
+  "expand-0382",
+  "expand-0388",
+  "expand-0389"
+ ]
+}

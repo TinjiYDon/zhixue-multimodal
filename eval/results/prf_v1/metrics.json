@@ -1,0 +1,129 @@
+{
+  "method": "pseudo-relevance feedback on cached text-embedding-v3 node vectors",
+  "alpha": "score = alpha*lex + (1-alpha)*cos(seed_vector, node_vector)",
+  "page_fusion": "attach overlapping OCR page to ASR evidence when fuse_page=True",
+  "results": {
+    "v06_dev_a1.0_fuse0": {
+      "hit8": 0.9726,
+      "ecr": 0.9612,
+      "tiou": 0.7042,
+      "pageacc": 0.1096,
+      "n": 73
+    },
+    "v06_dev_a1.0_fuse1": {
+      "hit8": 1.0,
+      "ecr": 0.9954,
+      "tiou": 0.7042,
+      "pageacc": 0.7534,
+      "n": 73
+    },
+    "v06_dev_a0.8_fuse0": {
+      "hit8": 1.0,
+      "ecr": 0.9886,
+      "tiou": 0.6582,
+      "pageacc": 0.0959,
+      "n": 73
+    },
+    "v06_dev_a0.8_fuse1": {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.6582,
+      "pageacc": 0.7808,
+      "n": 73
+    },
+    "v06_test_a1.0_fuse0": {
+      "hit8": 0.8779,
+      "ecr": 0.8702,
+      "tiou": 0.5494,
+      "pageacc": 0.2672,
+      "n": 131
+    },
+    "v06_test_a1.0_fuse1": {
+      "hit8": 0.9847,
+      "ecr": 0.9847,
+      "tiou": 0.5494,
+      "pageacc": 0.6718,
+      "n": 131
+    },
+    "v06_test_a0.8_fuse0": {
+      "hit8": 0.9008,
+      "ecr": 0.8969,
+      "tiou": 0.5547,
+      "pageacc": 0.1985,
+      "n": 131
+    },
+    "v06_test_a0.8_fuse1": {
+      "hit8": 0.9924,
+      "ecr": 0.9924,
+      "tiou": 0.5547,
+      "pageacc": 0.6641,
+      "n": 131
+    },
+    "long_dev_a1.0_fuse0": {
+      "hit8": 0.5106,
+      "ecr": 0.4752,
+      "tiou": 0.2338,
+      "pageacc": 0.0426,
+      "n": 47
+    },
+    "long_dev_a1.0_fuse1": {
+      "hit8": 0.5745,
+      "ecr": 0.539,
+      "tiou": 0.2338,
+      "pageacc": 0.1064,
+      "n": 47
+    },
+    "long_dev_a0.8_fuse0": {
+      "hit8": 0.3617,
+      "ecr": 0.3369,
+      "tiou": 0.2356,
+      "pageacc": 0.0213,
+      "n": 47
+    },
+    "long_dev_a0.8_fuse1": {
+      "hit8": 0.4255,
+      "ecr": 0.4007,
+      "tiou": 0.2356,
+      "pageacc": 0.0851,
+      "n": 47
+    },
+    "long_test_a1.0_fuse0": {
+      "hit8": 0.6364,
+      "ecr": 0.6364,
+      "tiou": 0.3242,
+      "pageacc": 0.1455,
+      "n": 55
+    },
+    "long_test_a1.0_fuse1": {
+      "hit8": 0.6364,
+      "ecr": 0.6364,
+      "tiou": 0.3242,
+      "pageacc": 0.1455,
+      "n": 55
+    },
+    "long_test_a0.8_fuse0": {
+      "hit8": 0.6364,
+      "ecr": 0.6364,
+      "tiou": 0.3427,
+      "pageacc": 0.0909,
+      "n": 55
+    },
+    "long_test_a0.8_fuse1": {
+      "hit8": 0.6364,
+      "ecr": 0.6364,
+      "tiou": 0.3427,
+      "pageacc": 0.0909,
+      "n": 55
+    }
+  },
+  "cache_vectors": {
+    "mooc_short": 18,
+    "mooc_clip": 58,
+    "fudan_p1": 97,
+    "fudan_p6": 61,
+    "fudan_p7": 69,
+    "fudan_p8": 79,
+    "fudan_p10": 92,
+    "long_course": 788
+  }
+}

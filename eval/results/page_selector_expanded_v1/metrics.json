@@ -1,0 +1,22 @@
+{
+  "v06_dev": {
+    "n": 73,
+    "rule": 0.7945,
+    "learned_auto": 0.7945
+  },
+  "v06_test": {
+    "n": 131,
+    "rule": 0.8168,
+    "learned_auto": 0.8244
+  },
+  "long_dev": {
+    "n": 47,
+    "rule": 0.3404,
+    "learned_auto": 0.1915
+  },
+  "long_test": {
+    "n": 55,
+    "rule": 0.2364,
+    "learned_auto": 0.1636
+  }
+}

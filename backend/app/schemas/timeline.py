@@ -10,12 +10,25 @@ class TimelineCue(BaseModel):
 
 
 class TimelineSlide(BaseModel):
-    """PPT/slide anchor aligned to time."""
+    """场景理解页 / PPT 锚点（可含关键帧、OCR、要点概括）。"""
 
     page: int = Field(..., ge=1)
     t_start: float = Field(..., ge=0)
     title: str = ""
     image_url: str | None = None
+    summary: str = ""
+    bullets: list[str] = Field(default_factory=list)
+    ocr_text: str = ""
+    kind: str = Field(default="slide", description="slide | scene（关键帧理解页）")
+    t_end: float | None = None
+
+
+class TimelineIngestRequest(BaseModel):
+    """导入外部转写结果（真实视频 ASR 等）到 timeline + CMTEI。"""
+
+    segments: list[dict] = Field(default_factory=list)
+    slides: list[dict] | None = None
+    message: str | None = "ingested transcript"
 
 
 class TimelineResponse(BaseModel):

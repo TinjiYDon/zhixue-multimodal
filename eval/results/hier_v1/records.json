@@ -1,0 +1,3788 @@
+{
+  "dev_full": [
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.07076350093109868,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0001",
+      "route": null
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.10893854748603352,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0002",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.3375999999999999,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0003",
+      "route": null
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0004",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.35199999999999987,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0005",
+      "route": null
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0006",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.2943999999999994,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0007",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.17440000000000055,
+      "pageacc": 1.0,
+      "id": "ceqa-v06-0008",
+      "route": null
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0009",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.4264432029795158,
+      "pageacc": 1.0,
+      "id": "ceqa-v06-0010",
+      "route": null
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.08379888268156428,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0011",
+      "route": null
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.036312849162011225,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0012",
+      "route": null
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.15200000000000016,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0013",
+      "route": null
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.250359712230216,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0014",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.1208665906499433,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0015",
+      "route": null
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.2943999999999994,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0016",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.3029787234042531,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0017",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.15200000000000016,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0018",
+      "route": null
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.20480000000000018,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0019",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.3029787234042531,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0020",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.5899280575539557,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0021",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 0.5,
+      "tiou": 0.5604606525911711,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0022",
+      "route": null
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.2640000000000009,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0023",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.17440000000000055,
+      "pageacc": 1.0,
+      "id": "ceqa-v06-0024",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.47399999999999975,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0025",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.46468085106383045,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0026",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 0.3333333333333333,
+      "tiou": 0.8333333333333334,
+      "pageacc": 1.0,
+      "id": "ceqa-v06-0027",
+      "route": null
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.18255728011825811,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0031",
+      "route": null
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0032",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.16341030195382178,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0033",
+      "route": null
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0034",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.515151515151517,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0035",
+      "route": null
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0036",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.44,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0037",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.4530956848030032,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0038",
+      "route": null
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.18255728011825811,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0039",
+      "route": null
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.1801801801801798,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0040",
+      "route": null
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.27791563275434544,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0041",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.5676567656765817,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0042",
+      "route": null
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0043",
+      "route": null
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.18255728011825811,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0044",
+      "route": null
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.16341030195382178,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0045",
+      "route": null
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.1801801801801798,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0046",
+      "route": null
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.2789768185451648,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0047",
+      "route": null
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0048",
+      "route": null
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.28,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0049",
+      "route": null
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0050",
+      "route": null
+    }
+  ],
+  "dev_route_top1": [
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.07076350093109868,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0001",
+      "route": {
+        "route": [
+          "lec_p1"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.10893854748603352,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0002",
+      "route": {
+        "route": [
+          "lec_p1"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.3375999999999999,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0003",
+      "route": {
+        "route": [
+          "lec_p1"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0004",
+      "route": {
+        "route": [
+          "lec_p1"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.35199999999999987,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0005",
+      "route": {
+        "route": [
+          "lec_p1"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0006",
+      "route": {
+        "route": [
+          "lec_p1"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.2943999999999994,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0007",
+      "route": {
+        "route": [
+          "lec_p1"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.17440000000000055,
+      "pageacc": 1.0,
+      "id": "ceqa-v06-0008",
+      "route": {
+        "route": [
+          "lec_p1"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0009",
+      "route": {
+        "route": [
+          "lec_p7"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.4264432029795158,
+      "pageacc": 1.0,
+      "id": "ceqa-v06-0010",
+      "route": {
+        "route": [
+          "lec_p1"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.08379888268156428,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0011",
+      "route": {
+        "route": [
+          "lec_p1"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.036312849162011225,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0012",
+      "route": {
+        "route": [
+          "lec_p1"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.15200000000000016,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0013",
+      "route": {
+        "route": [
+          "lec_p1"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.250359712230216,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0014",
+      "route": {
+        "route": [
+          "lec_p1"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.1208665906499433,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0015",
+      "route": {
+        "route": [
+          "lec_p1"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.2943999999999994,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0016",
+      "route": {
+        "route": [
+          "lec_p1"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.3029787234042531,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0017",
+      "route": {
+        "route": [
+          "lec_p1"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.15200000000000016,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0018",
+      "route": {
+        "route": [
+          "lec_p1"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0019",
+      "route": {
+        "route": [
+          "lec_p7"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.3029787234042531,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0020",
+      "route": {
+        "route": [
+          "lec_p1"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.5899280575539557,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0021",
+      "route": {
+        "route": [
+          "lec_p1"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 0.5,
+      "tiou": 0.5604606525911711,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0022",
+      "route": {
+        "route": [
+          "lec_p1"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.2640000000000009,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0023",
+      "route": {
+        "route": [
+          "lec_p1"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.17440000000000055,
+      "pageacc": 1.0,
+      "id": "ceqa-v06-0024",
+      "route": {
+        "route": [
+          "lec_p1"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.47399999999999975,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0025",
+      "route": {
+        "route": [
+          "lec_p1"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.46468085106383045,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0026",
+      "route": {
+        "route": [
+          "lec_p1"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 0.3333333333333333,
+      "tiou": 0.8333333333333334,
+      "pageacc": 1.0,
+      "id": "ceqa-v06-0027",
+      "route": {
+        "route": [
+          "lec_p1"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.18255728011825811,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0031",
+      "route": {
+        "route": [
+          "lec_p6"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.24,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0032",
+      "route": {
+        "route": [
+          "lec_p6"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.16341030195382178,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0033",
+      "route": {
+        "route": [
+          "lec_p6"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0034",
+      "route": {
+        "route": [
+          "lec_p7"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.515151515151517,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0035",
+      "route": {
+        "route": [
+          "lec_p6"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0036",
+      "route": {
+        "route": [
+          "lec_p7"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.44,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0037",
+      "route": {
+        "route": [
+          "lec_p6"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.4530956848030032,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0038",
+      "route": {
+        "route": [
+          "lec_p6"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0039",
+      "route": {
+        "route": [
+          "lec_p10"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.1801801801801798,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0040",
+      "route": {
+        "route": [
+          "lec_p6"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.27791563275434544,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0041",
+      "route": {
+        "route": [
+          "lec_p6"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.5676567656765817,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0042",
+      "route": {
+        "route": [
+          "lec_p6"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0043",
+      "route": {
+        "route": [
+          "lec_p6"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0044",
+      "route": {
+        "route": [
+          "lec_p10"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.16341030195382178,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0045",
+      "route": {
+        "route": [
+          "lec_p6"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.1801801801801798,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0046",
+      "route": {
+        "route": [
+          "lec_p6"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.2789768185451648,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0047",
+      "route": {
+        "route": [
+          "lec_p6"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0048",
+      "route": {
+        "route": [
+          "lec_p1"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.28,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0049",
+      "route": {
+        "route": [
+          "lec_p6"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0050",
+      "route": {
+        "route": [
+          "lec_p1"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    }
+  ],
+  "dev_route_top2": [
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.07076350093109868,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0001",
+      "route": {
+        "route": [
+          "lec_p1",
+          "lec_p6"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.10893854748603352,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0002",
+      "route": {
+        "route": [
+          "lec_p1",
+          "lec_p10"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.3375999999999999,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0003",
+      "route": {
+        "route": [
+          "lec_p1",
+          "lec_p10"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0004",
+      "route": {
+        "route": [
+          "lec_p1",
+          "lec_p6"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.35199999999999987,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0005",
+      "route": {
+        "route": [
+          "lec_p1",
+          "lec_p10"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0006",
+      "route": {
+        "route": [
+          "lec_p1",
+          "lec_p7"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.2943999999999994,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0007",
+      "route": {
+        "route": [
+          "lec_p1",
+          "lec_p10"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.17440000000000055,
+      "pageacc": 1.0,
+      "id": "ceqa-v06-0008",
+      "route": {
+        "route": [
+          "lec_p1",
+          "lec_p8"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0009",
+      "route": {
+        "route": [
+          "lec_p1",
+          "lec_p7"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.4264432029795158,
+      "pageacc": 1.0,
+      "id": "ceqa-v06-0010",
+      "route": {
+        "route": [
+          "lec_p1",
+          "lec_p6"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.08379888268156428,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0011",
+      "route": {
+        "route": [
+          "lec_p1",
+          "lec_p7"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.036312849162011225,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0012",
+      "route": {
+        "route": [
+          "lec_p1",
+          "lec_p6"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.15200000000000016,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0013",
+      "route": {
+        "route": [
+          "lec_p1",
+          "lec_p6"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.250359712230216,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0014",
+      "route": {
+        "route": [
+          "lec_p1",
+          "lec_p10"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.1208665906499433,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0015",
+      "route": {
+        "route": [
+          "lec_p1",
+          "lec_p10"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.2943999999999994,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0016",
+      "route": {
+        "route": [
+          "lec_p1",
+          "lec_p8"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.3029787234042531,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0017",
+      "route": {
+        "route": [
+          "lec_p1",
+          "lec_p10"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.15200000000000016,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0018",
+      "route": {
+        "route": [
+          "lec_p1",
+          "lec_p6"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0019",
+      "route": {
+        "route": [
+          "lec_p7",
+          "lec_p10"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.3029787234042531,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0020",
+      "route": {
+        "route": [
+          "lec_p1",
+          "lec_p6"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.5899280575539557,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0021",
+      "route": {
+        "route": [
+          "lec_p1",
+          "lec_p10"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 0.5,
+      "tiou": 0.5604606525911711,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0022",
+      "route": {
+        "route": [
+          "lec_p1",
+          "lec_p8"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.2640000000000009,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0023",
+      "route": {
+        "route": [
+          "lec_p1",
+          "lec_p6"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.17440000000000055,
+      "pageacc": 1.0,
+      "id": "ceqa-v06-0024",
+      "route": {
+        "route": [
+          "lec_p1",
+          "lec_p10"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.47399999999999975,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0025",
+      "route": {
+        "route": [
+          "lec_p1",
+          "lec_p10"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.46468085106383045,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0026",
+      "route": {
+        "route": [
+          "lec_p1",
+          "lec_p6"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 0.3333333333333333,
+      "tiou": 0.8333333333333334,
+      "pageacc": 1.0,
+      "id": "ceqa-v06-0027",
+      "route": {
+        "route": [
+          "lec_p1",
+          "lec_p8"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.18255728011825811,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0031",
+      "route": {
+        "route": [
+          "lec_p6",
+          "lec_p7"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0032",
+      "route": {
+        "route": [
+          "lec_p1",
+          "lec_p6"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.16341030195382178,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0033",
+      "route": {
+        "route": [
+          "lec_p1",
+          "lec_p6"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0034",
+      "route": {
+        "route": [
+          "lec_p6",
+          "lec_p7"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.515151515151517,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0035",
+      "route": {
+        "route": [
+          "lec_p6",
+          "lec_p7"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0036",
+      "route": {
+        "route": [
+          "lec_p6",
+          "lec_p7"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.44,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0037",
+      "route": {
+        "route": [
+          "lec_p1",
+          "lec_p6"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.4530956848030032,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0038",
+      "route": {
+        "route": [
+          "lec_p6",
+          "lec_p8"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.18255728011825811,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0039",
+      "route": {
+        "route": [
+          "lec_p6",
+          "lec_p10"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.1801801801801798,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0040",
+      "route": {
+        "route": [
+          "lec_p6",
+          "lec_p7"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.27791563275434544,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0041",
+      "route": {
+        "route": [
+          "lec_p6",
+          "lec_p7"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.5676567656765817,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0042",
+      "route": {
+        "route": [
+          "lec_p1",
+          "lec_p6"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0043",
+      "route": {
+        "route": [
+          "lec_p6",
+          "lec_p7"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.18255728011825811,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0044",
+      "route": {
+        "route": [
+          "lec_p6",
+          "lec_p10"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.16341030195382178,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0045",
+      "route": {
+        "route": [
+          "lec_p1",
+          "lec_p6"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.1801801801801798,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0046",
+      "route": {
+        "route": [
+          "lec_p6",
+          "lec_p7"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.2789768185451648,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0047",
+      "route": {
+        "route": [
+          "lec_p6",
+          "lec_p10"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0048",
+      "route": {
+        "route": [
+          "lec_p1",
+          "lec_p6"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.28,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0049",
+      "route": {
+        "route": [
+          "lec_p6",
+          "lec_p7"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0050",
+      "route": {
+        "route": [
+          "lec_p1",
+          "lec_p6"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    }
+  ],
+  "test_full": [
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0054",
+      "route": null
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0055",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.12749999999999773,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0056",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.35256410256410464,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0057",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.35638297872341534,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0058",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.8809523809523758,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0059",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.9473684210526315,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0060",
+      "route": null
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0061",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.9904761904761633,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0062",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.3823529411764693,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0063",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.35256410256410464,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0064",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.5810810810810728,
+      "pageacc": 1.0,
+      "id": "ceqa-v06-0065",
+      "route": null
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0066",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.44400000000001455,
+      "pageacc": 1.0,
+      "id": "ceqa-v06-0067",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.5810810810810728,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0068",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.35117056856187184,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0069",
+      "route": null
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0070",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.24632352941177638,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0071",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.4548494983277548,
+      "pageacc": 1.0,
+      "id": "ceqa-v06-0072",
+      "route": null
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0077",
+      "route": null
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0078",
+      "route": null
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0079",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.409210526315769,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0080",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.33559322033896816,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0081",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.554054054054035,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0082",
+      "route": null
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0083",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.6892712550607156,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0084",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.08181818181818182,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0085",
+      "route": null
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0086",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.3418803418803557,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0087",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.554054054054035,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0088",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.2976000000000022,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0089",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.36182336182335756,
+      "pageacc": 1.0,
+      "id": "ceqa-v06-0090",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.8776142525174502,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0091",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.8161148783406571,
+      "pageacc": 1.0,
+      "id": "ceqa-v06-0092",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.3642582300128272,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0097",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.538681948424066,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0098",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.19239999999999782,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0099",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.974842767295619,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0100",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.7987012987013293,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0101",
+      "route": null
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0102",
+      "route": null
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0103",
+      "route": null
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.1289213579716374,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0104",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.9690721649484808,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0105",
+      "route": null
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0106",
+      "route": null
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0107",
+      "route": null
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0108",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.9868421052631697,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0109",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.5394736842105408,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0110",
+      "route": null
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0111",
+      "route": null
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0112",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.4025157232704236,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0113",
+      "route": null
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0114",
+      "route": null
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0115",
+      "route": null
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.5871999999999935,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0116",
+      "route": null
+    }
+  ],
+  "test_route_top1": [
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0054",
+      "route": {
+        "route": [
+          "lec_p7"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0055",
+      "route": {
+        "route": [
+          "lec_p7"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0056",
+      "route": {
+        "route": [
+          "lec_p10"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.35256410256410464,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0057",
+      "route": {
+        "route": [
+          "lec_p7"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0058",
+      "route": {
+        "route": [
+          "lec_p10"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0059",
+      "route": {
+        "route": [
+          "lec_p10"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.9473684210526315,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0060",
+      "route": {
+        "route": [
+          "lec_p7"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0061",
+      "route": {
+        "route": [
+          "lec_p10"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.9904761904761633,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0062",
+      "route": {
+        "route": [
+          "lec_p7"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0063",
+      "route": {
+        "route": [
+          "lec_p6"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0064",
+      "route": {
+        "route": [
+          "lec_p10"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.5810810810810728,
+      "pageacc": 1.0,
+      "id": "ceqa-v06-0065",
+      "route": {
+        "route": [
+          "lec_p7"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0066",
+      "route": {
+        "route": [
+          "lec_p6"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.44400000000001455,
+      "pageacc": 1.0,
+      "id": "ceqa-v06-0067",
+      "route": {
+        "route": [
+          "lec_p7"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0068",
+      "route": {
+        "route": [
+          "lec_p10"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0069",
+      "route": {
+        "route": [
+          "lec_p8"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0070",
+      "route": {
+        "route": [
+          "lec_p6"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.24632352941177638,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0071",
+      "route": {
+        "route": [
+          "lec_p7"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0072",
+      "route": {
+        "route": [
+          "lec_p8"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0077",
+      "route": {
+        "route": [
+          "lec_p6"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0078",
+      "route": {
+        "route": [
+          "lec_p6"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0079",
+      "route": {
+        "route": [
+          "lec_p10"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.409210526315769,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0080",
+      "route": {
+        "route": [
+          "lec_p8"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0081",
+      "route": {
+        "route": [
+          "lec_p10"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.554054054054035,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0082",
+      "route": {
+        "route": [
+          "lec_p8"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0083",
+      "route": {
+        "route": [
+          "lec_p7"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0084",
+      "route": {
+        "route": [
+          "lec_p7"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0085",
+      "route": {
+        "route": [
+          "lec_p10"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0086",
+      "route": {
+        "route": [
+          "lec_p10"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0087",
+      "route": {
+        "route": [
+          "lec_p1"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.554054054054035,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0088",
+      "route": {
+        "route": [
+          "lec_p8"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0089",
+      "route": {
+        "route": [
+          "lec_p1"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0090",
+      "route": {
+        "route": [
+          "lec_p1"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.8776142525174502,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0091",
+      "route": {
+        "route": [
+          "lec_p8"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0092",
+      "route": {
+        "route": [
+          "lec_p1"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0097",
+      "route": {
+        "route": [
+          "lec_p6"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.538681948424066,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0098",
+      "route": {
+        "route": [
+          "lec_p10"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0099",
+      "route": {
+        "route": [
+          "lec_p8"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.974842767295619,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0100",
+      "route": {
+        "route": [
+          "lec_p10"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.7987012987013293,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0101",
+      "route": {
+        "route": [
+          "lec_p10"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0102",
+      "route": {
+        "route": [
+          "lec_p10"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0103",
+      "route": {
+        "route": [
+          "lec_p10"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.1289213579716374,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0104",
+      "route": {
+        "route": [
+          "lec_p10"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.9690721649484808,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0105",
+      "route": {
+        "route": [
+          "lec_p10"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.48623853211015683,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0106",
+      "route": {
+        "route": [
+          "lec_p10"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.039600000000000364,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0107",
+      "route": {
+        "route": [
+          "lec_p10"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0108",
+      "route": {
+        "route": [
+          "lec_p7"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.9868421052631697,
+      "pageacc": 1.0,
+      "id": "ceqa-v06-0109",
+      "route": {
+        "route": [
+          "lec_p10"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.5394736842105408,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0110",
+      "route": {
+        "route": [
+          "lec_p10"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0111",
+      "route": {
+        "route": [
+          "lec_p1"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0112",
+      "route": {
+        "route": [
+          "lec_p10"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.4025157232704236,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0113",
+      "route": {
+        "route": [
+          "lec_p10"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0114",
+      "route": {
+        "route": [
+          "lec_p10"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0115",
+      "route": {
+        "route": [
+          "lec_p10"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.5871999999999935,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0116",
+      "route": {
+        "route": [
+          "lec_p10"
+        ],
+        "top_n": 1,
+        "fallback": false
+      }
+    }
+  ],
+  "test_route_top2": [
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0054",
+      "route": {
+        "route": [
+          "lec_p6",
+          "lec_p7"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0055",
+      "route": {
+        "route": [
+          "lec_p1",
+          "lec_p7"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0056",
+      "route": {
+        "route": [
+          "lec_p6",
+          "lec_p10"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.35256410256410464,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0057",
+      "route": {
+        "route": [
+          "lec_p6",
+          "lec_p7"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.35638297872341534,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0058",
+      "route": {
+        "route": [
+          "lec_p7",
+          "lec_p10"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.8809523809523758,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0059",
+      "route": {
+        "route": [
+          "lec_p7",
+          "lec_p10"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.9473684210526315,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0060",
+      "route": {
+        "route": [
+          "lec_p7",
+          "lec_p10"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0061",
+      "route": {
+        "route": [
+          "lec_p6",
+          "lec_p10"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.9904761904761633,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0062",
+      "route": {
+        "route": [
+          "lec_p6",
+          "lec_p7"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0063",
+      "route": {
+        "route": [
+          "lec_p6",
+          "lec_p8"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.35256410256410464,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0064",
+      "route": {
+        "route": [
+          "lec_p7",
+          "lec_p10"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.5810810810810728,
+      "pageacc": 1.0,
+      "id": "ceqa-v06-0065",
+      "route": {
+        "route": [
+          "lec_p1",
+          "lec_p7"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.044657097288671475,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0066",
+      "route": {
+        "route": [
+          "lec_p6",
+          "lec_p7"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.44400000000001455,
+      "pageacc": 1.0,
+      "id": "ceqa-v06-0067",
+      "route": {
+        "route": [
+          "lec_p7",
+          "lec_p10"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.5810810810810728,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0068",
+      "route": {
+        "route": [
+          "lec_p7",
+          "lec_p10"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.35117056856187184,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0069",
+      "route": {
+        "route": [
+          "lec_p7",
+          "lec_p8"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0070",
+      "route": {
+        "route": [
+          "lec_p6",
+          "lec_p10"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.24632352941177638,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0071",
+      "route": {
+        "route": [
+          "lec_p7",
+          "lec_p10"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.4548494983277548,
+      "pageacc": 1.0,
+      "id": "ceqa-v06-0072",
+      "route": {
+        "route": [
+          "lec_p7",
+          "lec_p8"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0077",
+      "route": {
+        "route": [
+          "lec_p6",
+          "lec_p7"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0078",
+      "route": {
+        "route": [
+          "lec_p6",
+          "lec_p7"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0079",
+      "route": {
+        "route": [
+          "lec_p7",
+          "lec_p10"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.409210526315769,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0080",
+      "route": {
+        "route": [
+          "lec_p8",
+          "lec_p10"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.33559322033896816,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0081",
+      "route": {
+        "route": [
+          "lec_p8",
+          "lec_p10"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.554054054054035,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0082",
+      "route": {
+        "route": [
+          "lec_p6",
+          "lec_p8"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0083",
+      "route": {
+        "route": [
+          "lec_p6",
+          "lec_p7"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0084",
+      "route": {
+        "route": [
+          "lec_p6",
+          "lec_p7"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0085",
+      "route": {
+        "route": [
+          "lec_p6",
+          "lec_p10"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0086",
+      "route": {
+        "route": [
+          "lec_p8",
+          "lec_p10"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.3418803418803557,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0087",
+      "route": {
+        "route": [
+          "lec_p1",
+          "lec_p8"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.554054054054035,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0088",
+      "route": {
+        "route": [
+          "lec_p1",
+          "lec_p8"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0089",
+      "route": {
+        "route": [
+          "lec_p1",
+          "lec_p6"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0090",
+      "route": {
+        "route": [
+          "lec_p1",
+          "lec_p10"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.8776142525174502,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0091",
+      "route": {
+        "route": [
+          "lec_p6",
+          "lec_p8"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.8161148783406571,
+      "pageacc": 1.0,
+      "id": "ceqa-v06-0092",
+      "route": {
+        "route": [
+          "lec_p1",
+          "lec_p8"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0097",
+      "route": {
+        "route": [
+          "lec_p6",
+          "lec_p7"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.538681948424066,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0098",
+      "route": {
+        "route": [
+          "lec_p1",
+          "lec_p10"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.30353430353431454,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0099",
+      "route": {
+        "route": [
+          "lec_p8",
+          "lec_p10"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.974842767295619,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0100",
+      "route": {
+        "route": [
+          "lec_p6",
+          "lec_p10"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.7987012987013293,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0101",
+      "route": {
+        "route": [
+          "lec_p1",
+          "lec_p10"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0102",
+      "route": {
+        "route": [
+          "lec_p1",
+          "lec_p10"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0103",
+      "route": {
+        "route": [
+          "lec_p1",
+          "lec_p10"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.1289213579716374,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0104",
+      "route": {
+        "route": [
+          "lec_p6",
+          "lec_p10"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.9690721649484808,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0105",
+      "route": {
+        "route": [
+          "lec_p1",
+          "lec_p10"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0106",
+      "route": {
+        "route": [
+          "lec_p7",
+          "lec_p10"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0107",
+      "route": {
+        "route": [
+          "lec_p6",
+          "lec_p10"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0108",
+      "route": {
+        "route": [
+          "lec_p6",
+          "lec_p7"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.9868421052631697,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0109",
+      "route": {
+        "route": [
+          "lec_p7",
+          "lec_p10"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.5394736842105408,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0110",
+      "route": {
+        "route": [
+          "lec_p1",
+          "lec_p10"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0111",
+      "route": {
+        "route": [
+          "lec_p1",
+          "lec_p10"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0112",
+      "route": {
+        "route": [
+          "lec_p6",
+          "lec_p10"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.4025157232704236,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0113",
+      "route": {
+        "route": [
+          "lec_p6",
+          "lec_p10"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0114",
+      "route": {
+        "route": [
+          "lec_p7",
+          "lec_p10"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 0.0,
+      "ecr": 0.0,
+      "tiou": 0.0,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0115",
+      "route": {
+        "route": [
+          "lec_p7",
+          "lec_p10"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    },
+    {
+      "hit8": 1.0,
+      "ecr": 1.0,
+      "tiou": 0.5871999999999935,
+      "pageacc": 0.0,
+      "id": "ceqa-v06-0116",
+      "route": {
+        "route": [
+          "lec_p1",
+          "lec_p10"
+        ],
+        "top_n": 2,
+        "fallback": false
+      }
+    }
+  ]
+}

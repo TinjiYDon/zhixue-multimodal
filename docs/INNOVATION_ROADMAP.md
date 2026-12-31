@@ -8,6 +8,9 @@
 
 「实时」指课堂音视频与字幕/任务进度，**不接入 ICU 风险或床位模型**。投刊时可与 ICU Agent 并列展示同构工程方法。
 
+**创新声明（主叙事）：** **CMTEI + AEFW**（新索引 / 新融合检索 / 轻量可调参数），详见 [`INNOVATION_CMTEI.md`](INNOVATION_CMTEI.md)。  
+不以新训 ASR/OCR 权重为卖点。选型见 [`MODEL_SURVEY.md`](MODEL_SURVEY.md)，话术见 [`TEACHER_PITCH.md`](TEACHER_PITCH.md)。
+
 ## 分步里程碑
 
 | 阶段 | 目标 | 交付物 |

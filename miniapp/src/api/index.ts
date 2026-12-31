@@ -78,10 +78,27 @@ export interface Course {
   title: string
 }
 
+export interface EvidenceItem {
+  node_id: string
+  modality: string
+  t_start: number
+  t_end: number
+  page?: number | null
+  text: string
+  score: number
+  lex?: number
+  temp?: number
+  xmodal?: number
+  chain?: string[]
+}
+
 export interface AskResponse {
   course_id: string
   answer: string
   sources: string[]
+  evidence?: EvidenceItem[]
+  retrieval?: string
+  fusion_weights?: Record<string, number>
 }
 
 export interface HealthResponse {

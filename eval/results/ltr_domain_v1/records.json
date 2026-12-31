@@ -1,0 +1,5214 @@
+{
+  "v06_test": [
+    {
+      "id": "ceqa-v05-0031",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5431034482758621,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5431034482758621,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5431034482758621,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0032",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5714285714285713,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5714285714285713,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5714285714285713,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0033",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      }
+    },
+    {
+      "id": "ceqa-v05-0034",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.46153846153846134,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.46153846153846134,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.46153846153846134,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      }
+    },
+    {
+      "id": "ceqa-v05-0035",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.6451612903225804,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.6451612903225804,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.6451612903225804,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0036",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.3100775193798445,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.3100775193798445,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.3100775193798445,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0037",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5208333333333334,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0038",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.16307692307692342,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.16307692307692342,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.3046153846153847,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.2
+      }
+    },
+    {
+      "id": "ceqa-v05-0039",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.49038461538461475,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.49038461538461475,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.49038461538461475,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      }
+    },
+    {
+      "id": "ceqa-v05-0040",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5369127516778528,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.14285714285714285
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5369127516778528,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.14285714285714285
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0041",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.02756756756756746,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      }
+    },
+    {
+      "id": "ceqa-v05-0042",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.43010752688171905,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.43010752688171905,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0043",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0044",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4299999999999997,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4299999999999997,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4299999999999997,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0045",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0046",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      }
+    },
+    {
+      "id": "ceqa-v05-0047",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.23140495867768673,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.23140495867768673,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4710743801652892,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0048",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4144736842105258,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4144736842105258,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4144736842105258,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0049",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4299999999999997,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4299999999999997,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4299999999999997,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0050",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.3545454545454546,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.25
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.3545454545454546,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.25
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.05945945945945954,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0051",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0052",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0053",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0054",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0055",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      }
+    },
+    {
+      "id": "ceqa-v05-0056",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.16666666666666666
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.16666666666666666
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      }
+    },
+    {
+      "id": "ceqa-v05-0057",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      }
+    },
+    {
+      "id": "ceqa-v05-0058",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0059",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0060",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0061",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0062",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0063",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.46153846153846134,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.46153846153846134,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.46153846153846134,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0064",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.6451612903225804,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.6451612903225804,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.6451612903225804,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0065",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0066",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4382022471910106,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4382022471910106,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4382022471910106,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0067",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.049333333333333305,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.049333333333333305,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5208333333333334,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0068",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5096153846153852,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5096153846153852,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5096153846153852,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0069",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5789473684210531,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5789473684210531,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5789473684210531,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.25
+      }
+    },
+    {
+      "id": "ceqa-v05-0070",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5369127516778528,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5369127516778528,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5369127516778528,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      }
+    },
+    {
+      "id": "ceqa-v05-0071",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0072",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.43010752688171905,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.43010752688171905,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.43010752688171905,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0073",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0074",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5326086956521733,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5326086956521733,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5326086956521733,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0075",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.38211382113821035,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.38211382113821035,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.38211382113821035,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0076",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.6428571428571419,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0077",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4710743801652892,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4710743801652892,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4710743801652892,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      }
+    },
+    {
+      "id": "ceqa-v05-0078",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4144736842105258,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4144736842105258,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4144736842105258,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0079",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4299999999999997,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4299999999999997,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4299999999999997,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0080",
+      "task_type": "CMQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0081",
+      "task_type": "CMQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0082",
+      "task_type": "CMQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5714285714285713,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5714285714285713,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5714285714285713,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0083",
+      "task_type": "CMQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0084",
+      "task_type": "CMQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.42857142857142866,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.42857142857142866,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.42857142857142866,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0085",
+      "task_type": "CMQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0086",
+      "task_type": "CMQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.35795454545454547,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.35795454545454547,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.35795454545454547,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      }
+    },
+    {
+      "id": "ceqa-v05-0087",
+      "task_type": "CMQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5369127516778528,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5369127516778528,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5369127516778528,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0088",
+      "task_type": "CMQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5326086956521733,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5326086956521733,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5326086956521733,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0089",
+      "task_type": "CMQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.20394736842105185,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.14285714285714285
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.20394736842105185,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.14285714285714285
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.08216216216216214,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.14285714285714285
+      }
+    },
+    {
+      "id": "ceqa-v05-0090",
+      "task_type": "CMQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.050270270270270256,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.050270270270270256,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0091",
+      "task_type": "CMQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.35714285714285804,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.16666666666666666
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.35714285714285804,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.16666666666666666
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.0454054054054054,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      }
+    },
+    {
+      "id": "ceqa-v05-0092",
+      "task_type": "CMQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.06540540540540545,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.06540540540540545,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0093",
+      "task_type": "CMQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.38211382113821035,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.38211382113821035,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0094",
+      "task_type": "CMQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.35795454545454547,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.35795454545454547,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.35795454545454547,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0095",
+      "task_type": "CMQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.6666666666666666,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.6666666666666666,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.6666666666666666,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0096",
+      "task_type": "CMQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0097",
+      "task_type": "CMQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4299999999999997,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4299999999999997,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4299999999999997,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0098",
+      "task_type": "MQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5164835164835152,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5164835164835152,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.05945945945945954,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.125
+      }
+    },
+    {
+      "id": "ceqa-v05-0099",
+      "task_type": "MQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4299999999999997,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4299999999999997,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 0.5,
+        "tiou": 0.4299999999999997,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0100",
+      "task_type": "MQ",
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.24299065420560723,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.24299065420560723,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.25289017341040454,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      }
+    },
+    {
+      "id": "ceqa-v05-0101",
+      "task_type": "MQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.3149606299212598,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.3149606299212598,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.3149606299212598,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0102",
+      "task_type": "MQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5431034482758621,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5431034482758621,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5431034482758621,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0103",
+      "task_type": "MQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0104",
+      "task_type": "MQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 0.5,
+        "tiou": 0.5326086956521733,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.2
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 0.5,
+        "tiou": 0.5326086956521733,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.2
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.6428571428571419,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      }
+    },
+    {
+      "id": "ceqa-v05-0105",
+      "task_type": "MQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.17567567567567569,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.25
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.17567567567567569,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.25
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0106",
+      "task_type": "MQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4299999999999997,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4299999999999997,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4299999999999997,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      }
+    },
+    {
+      "id": "ceqa-v06-0054",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5480769230769235,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5480769230769235,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5480769230769235,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      }
+    },
+    {
+      "id": "ceqa-v06-0055",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.25
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.25
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0056",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.607843137254902,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.607843137254902,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.607843137254902,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0057",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0058",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4324324324324337,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4324324324324337,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.055919395465994934,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0059",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5119047619047629,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5119047619047629,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5119047619047629,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0060",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.04785894206549118,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.04785894206549118,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5473684210526334,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      }
+    },
+    {
+      "id": "ceqa-v06-0061",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      }
+    },
+    {
+      "id": "ceqa-v06-0062",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5480769230769235,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5480769230769235,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5480769230769235,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0063",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0064",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.25
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.25
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0065",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0066",
+      "task_type": "CMQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.40559440559440546,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.40559440559440546,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.40559440559440546,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0067",
+      "task_type": "CMQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4324324324324337,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4324324324324337,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.055919395465994934,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0068",
+      "task_type": "CMQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.02166246851385396,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.02166246851385396,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0069",
+      "task_type": "CMQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.3428571428571423,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.3428571428571423,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.3428571428571423,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0070",
+      "task_type": "CMQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0071",
+      "task_type": "MQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.2205128205128211,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.2205128205128211,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.2205128205128211,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0072",
+      "task_type": "MQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.26470588235294085,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.26470588235294085,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4852941176470586,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0077",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.2559726962457338,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.2559726962457338,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.10654545454545454,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      }
+    },
+    {
+      "id": "ceqa-v06-0078",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.19269776876267772,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.19269776876267772,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.17927272727272725,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.16666666666666666
+      }
+    },
+    {
+      "id": "ceqa-v06-0079",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.3535353535353537,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.3535353535353537,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.3535353535353537,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0080",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.37777777777777843,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.37777777777777843,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.37777777777777843,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0081",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.24152542372881258,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.24152542372881258,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.24152542372881258,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0082",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0083",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.18771331058020474,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.18771331058020474,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.2559726962457338,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0084",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0912778904665313,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0912778904665313,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.17927272727272725,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.25
+      }
+    },
+    {
+      "id": "ceqa-v06-0085",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.37777777777777843,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.37777777777777843,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.37777777777777843,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0086",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.25
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.25
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      }
+    },
+    {
+      "id": "ceqa-v06-0087",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0088",
+      "task_type": "CMQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.13666666666666646,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.13666666666666646,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      }
+    },
+    {
+      "id": "ceqa-v06-0089",
+      "task_type": "CMQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.12399999999999996,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.12399999999999996,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.12399999999999996,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.125
+      }
+    },
+    {
+      "id": "ceqa-v06-0090",
+      "task_type": "CMQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.06543019062338981,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0091",
+      "task_type": "MQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.23890784982935132,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.23890784982935132,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.21345454545454537,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0092",
+      "task_type": "MQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.2644255538382278,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.2644255538382278,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.2644255538382278,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0097",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4444444444444444,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4444444444444444,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5677039529015979,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0098",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.15606936416184977,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.15606936416184977,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.15895953757225406,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0099",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.19240000000000002,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.19240000000000002,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.19240000000000002,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0100",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.6305732484076422,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.6305732484076422,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.6305732484076422,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0101",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0102",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.2
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.2
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0103",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.06359999999999999,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      }
+    },
+    {
+      "id": "ceqa-v06-0104",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0105",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.28272251308900526,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.28272251308900526,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.397905759162304,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.14285714285714285
+      }
+    },
+    {
+      "id": "ceqa-v06-0106",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0107",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.03959999999999994,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0108",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.060400000000000065,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.14285714285714285
+      }
+    },
+    {
+      "id": "ceqa-v06-0109",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0110",
+      "task_type": "CMQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.6372549019607849,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.6372549019607849,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0111",
+      "task_type": "CMQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.01456582633053226,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.01456582633053226,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0112",
+      "task_type": "CMQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.16666666666666666
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.16666666666666666
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.016358543417366877,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0113",
+      "task_type": "CMQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4050632911392413,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4050632911392413,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5949367088607587,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0114",
+      "task_type": "MQ",
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.19640000000000002,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0115",
+      "task_type": "MQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 0.5,
+        "tiou": 0.053109243697478936,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 0.5,
+        "tiou": 0.053109243697478936,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 0.5,
+        "tiou": 0.23908523908523913,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0116",
+      "task_type": "MQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.41144414168937254,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.41144414168937254,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.41144414168937254,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    }
+  ],
+  "long_test": [
+    {
+      "id": "ceqa-v06-0054",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.15600000000000022,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.14285714285714285
+      }
+    },
+    {
+      "id": "ceqa-v06-0055",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0056",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.12749999999999773,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.12749999999999773,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0057",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.35256410256410464,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.35256410256410464,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.22,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.25
+      }
+    },
+    {
+      "id": "ceqa-v06-0058",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.35638297872341534,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.35638297872341534,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.44400000000001455,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0059",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.8809523809523758,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.8809523809523758,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.3359999999999854,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0060",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.9473684210526315,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.9473684210526315,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.38,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0061",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0062",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.9904761904761633,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.9904761904761633,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.46980392156862816,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0063",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.3823529411764693,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.3823529411764693,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.17200000000000729,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      }
+    },
+    {
+      "id": "ceqa-v06-0064",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.35256410256410464,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.35256410256410464,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.22,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.16666666666666666
+      }
+    },
+    {
+      "id": "ceqa-v06-0065",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5810810810810728,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5810810810810728,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.17199999999998908,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0066",
+      "task_type": "CMQ",
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0067",
+      "task_type": "CMQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.44400000000001455,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.44400000000001455,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.05591939546599679,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0068",
+      "task_type": "CMQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5810810810810728,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5810810810810728,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.02166246851385253,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0069",
+      "task_type": "CMQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.35117056856187184,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.35117056856187184,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4098490865766573,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0070",
+      "task_type": "CMQ",
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0071",
+      "task_type": "MQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.3794871794871608,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.3794871794871608,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.78,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0072",
+      "task_type": "MQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4548494983277548,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4548494983277548,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5439999999999964,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0077",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0078",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0079",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0080",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.409210526315769,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.409210526315769,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.2435991221653396,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.25
+      }
+    },
+    {
+      "id": "ceqa-v06-0081",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.33559322033896816,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.33559322033896816,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.3235972328977565,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      }
+    },
+    {
+      "id": "ceqa-v06-0082",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.554054054054035,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.554054054054035,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.26428027418124683,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      }
+    },
+    {
+      "id": "ceqa-v06-0083",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0084",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0085",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.08181818181818182,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.25
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.08181818181818182,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.25
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0086",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0087",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.3418803418803557,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.3418803418803557,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0088",
+      "task_type": "CMQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.554054054054035,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.554054054054035,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.13666666666666363,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.25
+      }
+    },
+    {
+      "id": "ceqa-v06-0089",
+      "task_type": "CMQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.2976000000000022,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.2976000000000022,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0090",
+      "task_type": "CMQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.20319999999999708,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.20319999999999708,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.06543019062338917,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.2
+      }
+    },
+    {
+      "id": "ceqa-v06-0091",
+      "task_type": "MQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.8776142525174502,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.2
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.8776142525174502,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.2
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0092",
+      "task_type": "MQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.8161148783406571,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.8161148783406571,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.26442555383822486,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.25
+      }
+    },
+    {
+      "id": "ceqa-v06-0097",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.3642582300128272,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.3642582300128272,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0098",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.538681948424066,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.538681948424066,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.10246948623332744,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0099",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.30353430353431454,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.30353430353431454,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.19239999999999782,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0100",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.974842767295619,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.974842767295619,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.06279999999999746,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0101",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.7987012987013293,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.7987012987013293,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.20800000000001093,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0102",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0103",
+      "task_type": "FQ",
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0104",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.1289213579716374,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.1289213579716374,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0105",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.9690721649484808,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.9690721649484808,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.12435411643128347,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0106",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0107",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.039600000000000364,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.039600000000000364,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0108",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0109",
+      "task_type": "TQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.9868421052631697,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.9868421052631697,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.01680672268907563,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.14285714285714285
+      }
+    },
+    {
+      "id": "ceqa-v06-0110",
+      "task_type": "CMQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.08160000000000309,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.25
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.08160000000000309,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.25
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0111",
+      "task_type": "CMQ",
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0112",
+      "task_type": "CMQ",
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0113",
+      "task_type": "CMQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4025157232704236,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4025157232704236,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.035406162464986915,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.2
+      }
+    },
+    {
+      "id": "ceqa-v06-0114",
+      "task_type": "MQ",
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0115",
+      "task_type": "MQ",
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 0.5,
+        "tiou": 0.053109243697479096,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.14285714285714285
+      }
+    },
+    {
+      "id": "ceqa-v06-0116",
+      "task_type": "MQ",
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5871999999999935,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5871999999999935,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5871999999999935,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      }
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "data": "data/ceqa/long/ceqa_long.jsonl",
+  "spans": [
+    {
+      "name": "lec_p1",
+      "start": 0.0,
+      "end": 789.25
+    },
+    {
+      "name": "lec_p6",
+      "start": 789.25,
+      "end": 2050.7799999999997
+    },
+    {
+      "name": "lec_p7",
+      "start": 2050.78,
+      "end": 2937.05
+    },
+    {
+      "name": "lec_p8",
+      "start": 2937.05,
+      "end": 3206.19
+    },
+    {
+      "name": "lec_p10",
+      "start": 3206.19,
+      "end": 3897.09
+    }
+  ],
+  "route_accuracy_test": {
+    "top1": 0.5091,
+    "top2": 0.7455,
+    "n": 55
+  },
+  "results": {
+    "dev_full": {
+      "metrics": {
+        "hit8": 0.4255,
+        "ecr": 0.4007,
+        "tiou": 0.2356,
+        "pageacc": 0.0851
+      },
+      "latency_ms": 232.9
+    },
+    "dev_route_top1": {
+      "metrics": {
+        "hit8": 0.4681,
+        "ecr": 0.4433,
+        "tiou": 0.2286,
+        "pageacc": 0.0851
+      },
+      "latency_ms": 291.06
+    },
+    "dev_route_top2": {
+      "metrics": {
+        "hit8": 0.4255,
+        "ecr": 0.4007,
+        "tiou": 0.2312,
+        "pageacc": 0.0851
+      },
+      "latency_ms": 281.51
+    },
+    "test_full": {
+      "metrics": {
+        "hit8": 0.6364,
+        "ecr": 0.6364,
+        "tiou": 0.3427,
+        "pageacc": 0.0909
+      },
+      "latency_ms": 224.58
+    },
+    "test_route_top1": {
+      "metrics": {
+        "hit8": 0.3818,
+        "ecr": 0.3818,
+        "tiou": 0.2256,
+        "pageacc": 0.0545
+      },
+      "latency_ms": 255.38
+    },
+    "test_route_top2": {
+      "metrics": {
+        "hit8": 0.5091,
+        "ecr": 0.5091,
+        "tiou": 0.3037,
+        "pageacc": 0.0727
+      },
+      "latency_ms": 226.15
+    }
+  }
+}

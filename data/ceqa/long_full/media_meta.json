@@ -1,0 +1,38 @@
+{
+  "bv": "BV1M24y1x7mM",
+  "format": "30016+30216 (360p)",
+  "media": {
+    "p1": {
+      "status": "ok",
+      "file": "lec_p1.mp4",
+      "size_mb": 12.23,
+      "duration_sec": 789.247
+    },
+    "p6": {
+      "status": "ok",
+      "file": "lec_p6.mp4",
+      "size_mb": 19.83,
+      "duration_sec": 1261.525
+    },
+    "p7": {
+      "status": "ok",
+      "file": "lec_p7.mp4",
+      "size_mb": 13.23,
+      "duration_sec": 886.271
+    },
+    "p8": {
+      "status": "ok",
+      "file": "lec_p8.mp4",
+      "size_mb": 4.87,
+      "duration_sec": 269.141
+    },
+    "p10": {
+      "status": "ok",
+      "file": "lec_p10.mp4",
+      "size_mb": 11.0,
+      "duration_sec": 690.901
+    }
+  },
+  "note": "",
+  "provenance": "视频来自 B站 BV1M24y1x7mM（复旦《人工智能导论》），yt-dlp 格式 30016+30216（360p）；2026-10-29 首次下载，2026-10-31 重下遇 HTTP 412，改用同 BV/同格式本地副本并 ffprobe 复核。"
+}

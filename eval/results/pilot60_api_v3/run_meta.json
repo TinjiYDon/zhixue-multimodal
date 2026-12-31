@@ -1,0 +1,223 @@
+{
+  "created_at": "2026-10-29T16:46:36+08:00",
+  "run_id": "20261029-164515-seed42",
+  "seed": 42,
+  "dataset": {
+    "path": "C:\\Users\\lenovo\\Desktop\\大创 zhixue\\zhixue-multimodal\\data\\ceqa\\ceqa_pilot60_v06.jsonl",
+    "sha256": "83948fd9d2c1ebb3a5968c62f65f1589954879516331671d9250f521002055e7",
+    "n_items": 60,
+    "distribution": {
+      "task_type": {
+        "FQ": 18,
+        "TQ": 15,
+        "CMQ": 12,
+        "UQ": 9,
+        "MQ": 6
+      },
+      "split": {
+        "dev": 21,
+        "test": 39
+      },
+      "clip": {
+        "mooc_short": 12,
+        "mooc_clip": 23,
+        "fudan_p1": 2,
+        "fudan_p6": 7,
+        "fudan_p7": 4,
+        "fudan_p8": 6,
+        "fudan_p10": 6
+      },
+      "answerable": {
+        "true": 51,
+        "false": 9
+      }
+    },
+    "filter": {
+      "split": "all",
+      "clips": [],
+      "task_types": [],
+      "limit": null
+    },
+    "n_validation_warnings": 60,
+    "validation_warnings": [
+      "ceqa-v05-0001: verified=false（草案数据，引用时需注明）",
+      "ceqa-v05-0004: verified=false（草案数据，引用时需注明）",
+      "ceqa-v05-0008: verified=false（草案数据，引用时需注明）",
+      "ceqa-v05-0009: verified=false（草案数据，引用时需注明）",
+      "ceqa-v05-0012: verified=false（草案数据，引用时需注明）",
+      "ceqa-v05-0013: verified=false（草案数据，引用时需注明）",
+      "ceqa-v05-0014: verified=false（草案数据，引用时需注明）",
+      "ceqa-v05-0018: verified=false（草案数据，引用时需注明）",
+      "ceqa-v05-0019: verified=false（草案数据，引用时需注明）",
+      "ceqa-v05-0021: verified=false（草案数据，引用时需注明）",
+      "ceqa-v05-0027: verified=false（草案数据，引用时需注明）",
+      "ceqa-v05-0030: verified=false（草案数据，引用时需注明）",
+      "ceqa-v05-0031: verified=false（草案数据，引用时需注明）",
+      "ceqa-v05-0041: verified=false（草案数据，引用时需注明）",
+      "ceqa-v05-0045: verified=false（草案数据，引用时需注明）",
+      "ceqa-v05-0048: verified=false（草案数据，引用时需注明）",
+      "ceqa-v05-0057: verified=false（草案数据，引用时需注明）",
+      "ceqa-v05-0061: verified=false（草案数据，引用时需注明）",
+      "ceqa-v05-0063: verified=false（草案数据，引用时需注明）",
+      "ceqa-v05-0064: verified=false（草案数据，引用时需注明）",
+      "ceqa-v05-0067: verified=false（草案数据，引用时需注明）",
+      "ceqa-v05-0069: verified=false（草案数据，引用时需注明）",
+      "ceqa-v05-0070: verified=false（草案数据，引用时需注明）",
+      "ceqa-v05-0071: verified=false（草案数据，引用时需注明）",
+      "ceqa-v05-0075: verified=false（草案数据，引用时需注明）",
+      "ceqa-v05-0079: verified=false（草案数据，引用时需注明）",
+      "ceqa-v05-0081: verified=false（草案数据，引用时需注明）",
+      "ceqa-v05-0088: verified=false（草案数据，引用时需注明）",
+      "ceqa-v05-0091: verified=false（草案数据，引用时需注明）",
+      "ceqa-v05-0099: verified=false（草案数据，引用时需注明）",
+      "ceqa-v05-0104: verified=false（草案数据，引用时需注明）",
+      "ceqa-v05-0106: verified=false（草案数据，引用时需注明）",
+      "ceqa-v05-0109: verified=false（草案数据，引用时需注明）",
+      "ceqa-v05-0116: verified=false（草案数据，引用时需注明）",
+      "ceqa-v05-0118: verified=false（草案数据，引用时需注明）",
+      "ceqa-v06-0025: verified=false（草案数据，引用时需注明）",
+      "ceqa-v06-0026: verified=false（草案数据，引用时需注明）",
+      "ceqa-v06-0033: verified=false（草案数据，引用时需注明）",
+      "ceqa-v06-0037: verified=false（草案数据，引用时需注明）",
+      "ceqa-v06-0039: verified=false（草案数据，引用时需注明）",
+      "ceqa-v06-0043: verified=false（草案数据，引用时需注明）",
+      "ceqa-v06-0044: verified=false（草案数据，引用时需注明）",
+      "ceqa-v06-0047: verified=false（草案数据，引用时需注明）",
+      "ceqa-v06-0053: verified=false（草案数据，引用时需注明）",
+      "ceqa-v06-0054: verified=false（草案数据，引用时需注明）",
+      "ceqa-v06-0055: verified=false（草案数据，引用时需注明）",
+      "ceqa-v06-0067: verified=false（草案数据，引用时需注明）",
+      "ceqa-v06-0076: verified=false（草案数据，引用时需注明）",
+      "ceqa-v06-0077: verified=false（草案数据，引用时需注明）",
+      "ceqa-v06-0080: verified=false（草案数据，引用时需注明）",
+      "ceqa-v06-0088: verified=false（草案数据，引用时需注明）",
+      "ceqa-v06-0090: verified=false（草案数据，引用时需注明）",
+      "ceqa-v06-0094: verified=false（草案数据，引用时需注明）",
+      "ceqa-v06-0095: verified=false（草案数据，引用时需注明）",
+      "ceqa-v06-0098: verified=false（草案数据，引用时需注明）",
+      "ceqa-v06-0101: verified=false（草案数据，引用时需注明）",
+      "ceqa-v06-0102: verified=false（草案数据，引用时需注明）",
+      "ceqa-v06-0109: verified=false（草案数据，引用时需注明）",
+      "ceqa-v06-0111: verified=false（草案数据，引用时需注明）",
+      "ceqa-v06-0115: verified=false（草案数据，引用时需注明）"
+    ]
+  },
+  "judge": "rule:v1(norm_match|char_f1>=0.6)",
+  "judge_desc": "归一化包含 或 char-F1 ≥ 0.6",
+  "systems_requested": [
+    "b5_llm"
+  ],
+  "systems_run": [
+    "b5_llm"
+  ],
+  "skips": {},
+  "clips": {
+    "fudan_p1": {
+      "clip": "fudan_p1",
+      "n_segments": 91,
+      "n_scenes": 6,
+      "transcript_source": "C:\\Users\\lenovo\\Desktop\\大创 zhixue\\zhixue-multimodal\\data\\ceqa\\transcripts\\fudan_p1.json",
+      "scenes_source": "C:\\Users\\lenovo\\Desktop\\大创 zhixue\\zhixue-multimodal\\data\\ceqa\\scenes.json",
+      "warnings": []
+    },
+    "fudan_p10": {
+      "clip": "fudan_p10",
+      "n_segments": 88,
+      "n_scenes": 4,
+      "transcript_source": "C:\\Users\\lenovo\\Desktop\\大创 zhixue\\zhixue-multimodal\\data\\ceqa\\transcripts\\fudan_p10.json",
+      "scenes_source": "C:\\Users\\lenovo\\Desktop\\大创 zhixue\\zhixue-multimodal\\data\\ceqa\\scenes.json",
+      "warnings": []
+    },
+    "fudan_p6": {
+      "clip": "fudan_p6",
+      "n_segments": 57,
+      "n_scenes": 4,
+      "transcript_source": "C:\\Users\\lenovo\\Desktop\\大创 zhixue\\zhixue-multimodal\\data\\ceqa\\transcripts\\fudan_p6.json",
+      "scenes_source": "C:\\Users\\lenovo\\Desktop\\大创 zhixue\\zhixue-multimodal\\data\\ceqa\\scenes.json",
+      "warnings": []
+    },
+    "fudan_p7": {
+      "clip": "fudan_p7",
+      "n_segments": 65,
+      "n_scenes": 4,
+      "transcript_source": "C:\\Users\\lenovo\\Desktop\\大创 zhixue\\zhixue-multimodal\\data\\ceqa\\transcripts\\fudan_p7.json",
+      "scenes_source": "C:\\Users\\lenovo\\Desktop\\大创 zhixue\\zhixue-multimodal\\data\\ceqa\\scenes.json",
+      "warnings": []
+    },
+    "fudan_p8": {
+      "clip": "fudan_p8",
+      "n_segments": 74,
+      "n_scenes": 5,
+      "transcript_source": "C:\\Users\\lenovo\\Desktop\\大创 zhixue\\zhixue-multimodal\\data\\ceqa\\transcripts\\fudan_p8.json",
+      "scenes_source": "C:\\Users\\lenovo\\Desktop\\大创 zhixue\\zhixue-multimodal\\data\\ceqa\\scenes.json",
+      "warnings": []
+    },
+    "mooc_clip": {
+      "clip": "mooc_clip",
+      "n_segments": 55,
+      "n_scenes": 3,
+      "transcript_source": "C:\\Users\\lenovo\\Desktop\\大创 zhixue\\zhixue-multimodal\\data\\ceqa\\transcripts\\mooc_clip.json",
+      "scenes_source": "C:\\Users\\lenovo\\Desktop\\大创 zhixue\\zhixue-multimodal\\data\\ceqa\\scenes.json",
+      "warnings": []
+    },
+    "mooc_short": {
+      "clip": "mooc_short",
+      "n_segments": 15,
+      "n_scenes": 3,
+      "transcript_source": "C:\\Users\\lenovo\\Desktop\\大创 zhixue\\zhixue-multimodal\\data\\ceqa\\transcripts\\mooc_short.json",
+      "scenes_source": "C:\\Users\\lenovo\\Desktop\\大创 zhixue\\zhixue-multimodal\\data\\ceqa\\scenes.json",
+      "warnings": []
+    }
+  },
+  "config": {
+    "judge_f1_threshold": 0.6,
+    "max_context_chars": 6000,
+    "b4_top_k": 8,
+    "b4_cite_top_k": 3,
+    "b5_variants": [],
+    "aefw_online": false,
+    "scenes_path": "C:\\Users\\lenovo\\Desktop\\大创 zhixue\\zhixue-multimodal\\data\\ceqa\\scenes.json",
+    "transcripts_dirs": [
+      "C:\\Users\\lenovo\\Desktop\\大创 zhixue\\zhixue-multimodal\\data\\ceqa\\transcripts",
+      "C:\\Users\\lenovo\\Documents\\deepseek-harness\\default-workspace\\guochuang\\exec\\transcripts"
+    ]
+  },
+  "runtime": {
+    "python": "3.12.10",
+    "platform": "Windows 11",
+    "executable": "C:\\Users\\lenovo\\Desktop\\大创 zhixue\\zhixue-multimodal\\backend\\.venv\\Scripts\\python.exe"
+  },
+  "git": {
+    "commit": "3bd884e1d50f7e185414bcdd7edc97ce7308f52e",
+    "dirty": 48
+  },
+  "env": {
+    "ZHIXUE_EVAL_BASE_URL": "<set>",
+    "ZHIXUE_EVAL_MODEL": "qwen3-vl-plus",
+    "ZHIXUE_EVAL_JUDGE": null,
+    "ZHIXUE_EVAL_PRICE_PER_1K_CNY": "0.001",
+    "ZHIXUE_EVAL_TIMEOUT": null,
+    "ZHIXUE_RETRIEVAL": null,
+    "ZHIXUE_ANSWER_MODE": null,
+    "ZHIXUE_AEFW_ONLINE": "0",
+    "ZHIXUE_TAU_SUFFICIENCY": null,
+    "ZHIXUE_TAU_CONFIDENCE": null,
+    "ZHIXUE_TEMPERATURE": null,
+    "ZHIXUE_CALIBRATION_PATH": null,
+    "PYTHONPATH": "C:\\Users\\lenovo\\Desktop\\大创 zhixue\\zhixue-multimodal\\backend",
+    "ZHIXUE_EVAL_API_KEY": "<set>"
+  },
+  "answer_mode": {
+    "b5_ecg_supported": false,
+    "probe": "B5 未运行",
+    "variants": {}
+  },
+  "stat": {
+    "bootstrap_resamples": 1000,
+    "alpha": 0.05,
+    "mcnemar": "exact two-sided binomial",
+    "multiple_comparison": "Holm-Bonferroni"
+  },
+  "results_file": "C:\\Users\\lenovo\\Desktop\\大创 zhixue\\zhixue-multimodal\\eval\\results\\pilot60_api_v3\\results.jsonl",
+  "n_records": 60
+}

@@ -1,0 +1,700 @@
+{
+ "schema_version": "1.0",
+ "generated_at": "2026-11-13T12:53:25+08:00",
+ "generator": "data/ceqa/build_v0_7.py",
+ "n_items": {
+  "short": 240,
+  "long": 120
+ },
+ "official_split": {
+  "rule": "按片段划分，与 v0_6 完全一致（未改动）：dev = mooc_short + fudan_p1 + fudan_p6；test = mooc_clip + fudan_p7 + fudan_p8 + fudan_p10",
+  "by_clip": {
+   "mooc_short": [
+    "dev"
+   ],
+   "mooc_clip": [
+    "test"
+   ],
+   "fudan_p1": [
+    "dev"
+   ],
+   "fudan_p6": [
+    "dev"
+   ],
+   "fudan_p7": [
+    "test"
+   ],
+   "fudan_p8": [
+    "test"
+   ],
+   "fudan_p10": [
+    "test"
+   ]
+  },
+  "counts": {
+   "dev": 83,
+   "test": 157
+  },
+  "status": "保留用于历史数字可比；**已知有事实级泄漏**，见 leakage_findings"
+ },
+ "group_split": {
+  "rule": "按内容 group 划分（防泄漏方案）：同一 group 内所有片段只出现在一个 split；group_split 与 official_split 不同，**两者不能混用**",
+  "group_assignment": {
+   "G1_search_problem_and_dfs": "dev",
+   "G2_cost_and_heuristics": "test"
+  },
+  "groups": {
+   "G1_search_problem_and_dfs": {
+    "clips": [
+     "mooc_short",
+     "mooc_clip",
+     "fudan_p1",
+     "fudan_p6"
+    ],
+    "why": "mooc 两段是复旦 p1 内容的剪切版（mooc_clip 与 fudan_p1 的内容 2-gram 重合 达到较小片段的 92.8%），p1/p6 同属“搜索问题四要素 + 无信息搜索”这一块"
+   },
+   "G2_cost_and_heuristics": {
+    "clips": [
+     "fudan_p7",
+     "fudan_p8",
+     "fudan_p10"
+    ],
+    "why": "p7（代价敏感/UCS）、p8（启发式）、p10（A*）是同一叙事线的后段，与 G1 的算法讲解内容重合较低（Jaccard 0.15—0.28）"
+   }
+  },
+  "clip_assignment": {
+   "mooc_short": "dev",
+   "mooc_clip": "dev",
+   "fudan_p1": "dev",
+   "fudan_p6": "dev",
+   "fudan_p7": "test",
+   "fudan_p8": "test",
+   "fudan_p10": "test"
+  },
+  "counts": {
+   "dev": 173,
+   "test": 67
+  },
+  "n_items_moved_vs_official": 90,
+  "moved_items": [
+   {
+    "id": "ceqa-v05-0031",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0032",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0033",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0034",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0035",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0036",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0037",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0038",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0039",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0040",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0041",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0042",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0043",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0044",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0045",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0046",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0047",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0048",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0049",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0050",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0051",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0052",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0053",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0054",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0055",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0056",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0057",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0058",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0059",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0060",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0061",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0062",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0063",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0064",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0065",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0066",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0067",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0068",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0069",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0070",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0071",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0072",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0073",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0074",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0075",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0076",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0077",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0078",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0079",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0080",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0081",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0082",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0083",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0084",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0085",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0086",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0087",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0088",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0089",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0090",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0091",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0092",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0093",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0094",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0095",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0096",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0097",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0098",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0099",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0100",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0101",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0102",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0103",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0104",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0105",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0106",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0107",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0108",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0109",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0110",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0111",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0112",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0113",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0114",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0115",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0116",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0117",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0118",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0119",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   },
+   {
+    "id": "ceqa-v05-0120",
+    "clip": "mooc_clip",
+    "official": "test",
+    "group_split": "dev"
+   }
+  ],
+  "caveat": "本数据集只有一门课（复旦《人工智能导论》），group 切分只能消除“片段的剪切/重复”，无法消除课程级先验；跨课程泛化仍未验证。"
+ },
+ "leakage_findings": {
+  "clip_cross_split_official": [],
+  "fact_level_overlap_measured": [
+   {
+    "a": "mooc_clip",
+    "b": "fudan_p1",
+    "jaccard": 0.4652,
+    "overlap_of_smaller": 0.9284
+   },
+   {
+    "a": "fudan_p1",
+    "b": "long_course",
+    "jaccard": 0.2993,
+    "overlap_of_smaller": 0.9988
+   },
+   {
+    "a": "mooc_short",
+    "b": "mooc_clip",
+    "jaccard": 0.2892,
+    "overlap_of_smaller": 0.9562
+   },
+   {
+    "a": "fudan_p10",
+    "b": "long_course",
+    "jaccard": 0.2823,
+    "overlap_of_smaller": 1.0
+   },
+   {
+    "a": "fudan_p8",
+    "b": "long_course",
+    "jaccard": 0.2787,
+    "overlap_of_smaller": 0.9988
+   },
+   {
+    "a": "fudan_p7",
+    "b": "long_course",
+    "jaccard": 0.2729,
+    "overlap_of_smaller": 1.0
+   },
+   {
+    "a": "fudan_p6",
+    "b": "long_course",
+    "jaccard": 0.2711,
+    "overlap_of_smaller": 0.9987
+   },
+   {
+    "a": "fudan_p6",
+    "b": "fudan_p7",
+    "jaccard": 0.1997,
+    "overlap_of_smaller": 0.3338
+   }
+  ],
+  "worst_pair": {
+   "a": "mooc_clip",
+   "b": "fudan_p1",
+   "jaccard": 0.4652,
+   "overlap_of_smaller": 0.9284
+  },
+  "short_long_same_items": "长集 120 题 = 短集中 5 个 fudan 片段的 120 题重新计时（同一批题，不能合并统计）",
+  "near_duplicate_pairs": {
+   "short": 1,
+   "long": 1
+  }
+ },
+ "weak_label_policy": {
+  "file": "data/ceqa/expanded/ceqa_expanded_v2.jsonl",
+  "allowed_splits": [
+   "train"
+  ],
+  "never_evaluate": true,
+  "note": "弱标注（weak_label=true, annotator=auto_weak）只可用于训练/检索索引；禁止出现于任何评测 test。"
+ },
+ "long_course": {
+  "file": "data/ceqa/long/ceqa_long_v0_7.jsonl",
+  "split": "沿用 v0_6 的 dev/test（dev 53 / test 67），与短集 fudan 子集是同一条 split",
+  "page_index": "data/ceqa/long_full/scenes_canonical.json"
+ }
+}

@@ -1,0 +1,45 @@
+[
+  {
+    "page": 1,
+    "t_start": 1.75,
+    "title": "场景1·SCORE:18",
+    "image_url": "/static/scene/realtime/page_01.png",
+    "summary": "SCORE:18；它在這個隔子世界裡面來進行生活；在世界當中我們有個主角也就是小黃人",
+    "bullets": [
+      "SCORE:18",
+      "它在這個隔子世界裡面來進行生活",
+      "在世界當中我們有個主角也就是小黃人"
+    ],
+    "ocr_text": "SCORE:18",
+    "kind": "scene",
+    "t_end": 13.75
+  },
+  {
+    "page": 2,
+    "t_start": 13.75,
+    "title": "场景2·對它來說目標就是吃更多的豆子",
+    "image_url": "/static/scene/realtime/page_02.png",
+    "summary": "對它來說目標就是吃更多的豆子；會讓它變成一個超級的狀態",
+    "bullets": [
+      "對它來說目標就是吃更多的豆子",
+      "會讓它變成一個超級的狀態"
+    ],
+    "ocr_text": "",
+    "kind": "scene",
+    "t_end": 25.75
+  },
+  {
+    "page": 3,
+    "t_start": 25.75,
+    "title": "场景3·而在這個生活環境當中它會有一…",
+    "image_url": "/static/scene/realtime/page_03.png",
+    "summary": "而在這個生活環境當中它會有一些敵人存在；會讓它變成一個超級的狀態",
+    "bullets": [
+      "而在這個生活環境當中它會有一些敵人存在",
+      "會讓它變成一個超級的狀態"
+    ],
+    "ocr_text": "",
+    "kind": "scene",
+    "t_end": 35.0
+  }
+]

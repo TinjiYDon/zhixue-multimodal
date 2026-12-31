@@ -1,0 +1,120 @@
+{
+  "created_at": "2026-10-29T17:26:41+08:00",
+  "long_clip": "long_course",
+  "lecture_order": [
+    "fudan_p1",
+    "fudan_p6",
+    "fudan_p7",
+    "fudan_p8",
+    "fudan_p10"
+  ],
+  "total_duration_sec": 3897.09,
+  "total_duration_min": 64.95,
+  "n_items": 120,
+  "n_segments": 607,
+  "n_scenes": 23,
+  "pages": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "excluded_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "split": {
+    "dev": 53,
+    "test": 67
+  },
+  "task_type": {
+    "FQ": 36,
+    "TQ": 30,
+    "CMQ": 24,
+    "MQ": 12,
+    "UQ": 18
+  },
+  "answerable": {
+    "true": 102,
+    "false": 18
+  },
+  "per_lecture": [
+    {
+      "source_clip": "fudan_p1",
+      "lecture": "lec_p1",
+      "duration": 789.25,
+      "offset": 0.0,
+      "n_segments": 118,
+      "transcript_file": "transcripts/lec_p1.json",
+      "backend": "faster-whisper/base/cpu-int8+zhconv-zh-cn"
+    },
+    {
+      "source_clip": "fudan_p6",
+      "lecture": "lec_p6",
+      "duration": 1261.53,
+      "offset": 789.25,
+      "n_segments": 193,
+      "transcript_file": "transcripts/lec_p6.json",
+      "backend": "faster-whisper/base/cpu-int8+zhconv-zh-cn"
+    },
+    {
+      "source_clip": "fudan_p7",
+      "lecture": "lec_p7",
+      "duration": 886.27,
+      "offset": 2050.78,
+      "n_segments": 131,
+      "transcript_file": "transcripts/lec_p7.json",
+      "backend": "faster-whisper/base/cpu-int8+zhconv-zh-cn"
+    },
+    {
+      "source_clip": "fudan_p8",
+      "lecture": "lec_p8",
+      "duration": 269.14,
+      "offset": 2937.05,
+      "n_segments": 20,
+      "transcript_file": "transcripts/lec_p8.json",
+      "backend": "faster-whisper/base/cpu-int8+zhconv-zh-cn"
+    },
+    {
+      "source_clip": "fudan_p10",
+      "lecture": "lec_p10",
+      "duration": 690.9,
+      "offset": 3206.19,
+      "n_segments": 145,
+      "transcript_file": "transcripts/lec_p10.json",
+      "backend": "faster-whisper/base/cpu-int8+zhconv-zh-cn"
+    }
+  ],
+  "n_items_by_lecture": {
+    "lec_p1": 30,
+    "lec_p6": 23,
+    "lec_p7": 23,
+    "lec_p8": 20,
+    "lec_p10": 24
+  },
+  "front_back_boundary_sec": 1500.0,
+  "note": "evidence 时间 = 讲偏移 + 原时间；page 不变；scene 页仅覆盖各讲前 300s"
+}

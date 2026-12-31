@@ -1,0 +1,14 @@
+{
+  "kind": "weakly_labeled_auto_expansion",
+  "n": 459,
+  "source": "long_course transcripts + scenes_full_union pages",
+  "warning": "auto labels only; human double annotation is still required",
+  "split": "all train",
+  "per_lecture": {
+    "lec_p1": 110,
+    "lec_p6": 219,
+    "lec_p7": 329,
+    "lec_p8": 349,
+    "lec_p10": 459
+  }
+}

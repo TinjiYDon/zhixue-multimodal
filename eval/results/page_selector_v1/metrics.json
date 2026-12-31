@@ -1,0 +1,26 @@
+{
+  "v06_dev_rule": null,
+  "v06_dev": {
+    "n": 73,
+    "learned": 0.7808,
+    "rule": 0.7945
+  },
+  "v06_test_rule": null,
+  "v06_test": {
+    "n": 131,
+    "learned": 0.8244,
+    "rule": 0.8168
+  },
+  "long_dev_rule": null,
+  "long_dev": {
+    "n": 47,
+    "learned": 0.4255,
+    "rule": 0.3404
+  },
+  "long_test_rule": null,
+  "long_test": {
+    "n": 55,
+    "learned": 0.3091,
+    "rule": 0.2364
+  }
+}

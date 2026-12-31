@@ -1,0 +1,6534 @@
+{
+  "dev": [
+    {
+      "id": "ceqa-v05-0001",
+      "clip": "mooc_short",
+      "task_type": "FQ",
+      "question": "课程说它看的第一个现实生活中的任务是什么？",
+      "pool_size": 18,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5231788079470199,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5231788079470199,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5231788079470199,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0002",
+      "clip": "mooc_short",
+      "task_type": "FQ",
+      "question": "课程如何评价吃豆人这款游戏？",
+      "pool_size": 18,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      }
+    },
+    {
+      "id": "ceqa-v05-0003",
+      "clip": "mooc_short",
+      "task_type": "FQ",
+      "question": "在这个世界当中，课程说主角是谁？",
+      "pool_size": 18,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.6043956043956041,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.6043956043956041,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.6043956043956041,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0004",
+      "clip": "mooc_short",
+      "task_type": "FQ",
+      "question": "小黄人是在什么样的世界里生活的？",
+      "pool_size": 18,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      }
+    },
+    {
+      "id": "ceqa-v05-0005",
+      "clip": "mooc_short",
+      "task_type": "FQ",
+      "question": "对小黄人来说，它的目标是什么？",
+      "pool_size": 18,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0006",
+      "clip": "mooc_short",
+      "task_type": "FQ",
+      "question": "课程说豆子有哪两个种类？",
+      "pool_size": 18,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.41999999999999993,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.41999999999999993,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.41999999999999993,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0007",
+      "clip": "mooc_short",
+      "task_type": "FQ",
+      "question": "吃下大豆子会让小黄人变成什么？",
+      "pool_size": 18,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.28831417624521083,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.2
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.28831417624521083,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.2
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.28831417624521083,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0008",
+      "clip": "mooc_short",
+      "task_type": "FQ",
+      "question": "小黄人的生活环境当中存在什么？",
+      "pool_size": 18,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5145945945945943,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.2
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5145945945945943,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.2
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5145945945945943,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.16666666666666666
+      }
+    },
+    {
+      "id": "ceqa-v05-0009",
+      "clip": "mooc_short",
+      "task_type": "FQ",
+      "question": "画面左上角标注的游戏名称是什么？",
+      "pool_size": 18,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0010",
+      "clip": "mooc_short",
+      "task_type": "TQ",
+      "question": "课程从第几秒开始提出第一个现实生活当中的任务是吃豆人？",
+      "pool_size": 18,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0011",
+      "clip": "mooc_short",
+      "task_type": "TQ",
+      "question": "“这是一个很经典的小游戏”出现在片段的哪个时间段？",
+      "pool_size": 18,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0012",
+      "clip": "mooc_short",
+      "task_type": "TQ",
+      "question": "介绍主角是小黄人的那句讲解出现在第几秒到第几秒？",
+      "pool_size": 18,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.6043956043956041,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.6043956043956041,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.6043956043956041,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0013",
+      "clip": "mooc_short",
+      "task_type": "TQ",
+      "question": "说明小黄人在格子世界中生活的时间段是哪一段？",
+      "pool_size": 18,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      }
+    },
+    {
+      "id": "ceqa-v05-0014",
+      "clip": "mooc_short",
+      "task_type": "TQ",
+      "question": "课程提出“目标就是吃更多的豆子”大约在第几秒？",
+      "pool_size": 18,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0015",
+      "clip": "mooc_short",
+      "task_type": "TQ",
+      "question": "“一种是普通的豆子”出现在第几秒？",
+      "pool_size": 18,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0016",
+      "clip": "mooc_short",
+      "task_type": "TQ",
+      "question": "说明大豆子会让小黄人变成超级状态的时间段是？",
+      "pool_size": 18,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.28831417624521083,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.16666666666666666
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.28831417624521083,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.16666666666666666
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.723809523809524,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      }
+    },
+    {
+      "id": "ceqa-v05-0017",
+      "clip": "mooc_short",
+      "task_type": "TQ",
+      "question": "提到敌人鬼怪出现在片段的哪个时间段？",
+      "pool_size": 18,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5145945945945943,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5145945945945943,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5145945945945943,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0018",
+      "clip": "mooc_short",
+      "task_type": "CMQ",
+      "question": "语音所说的“主角小黄人”，对应画面中的哪个形象？",
+      "pool_size": 18,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.6043956043956041,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.6043956043956041,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.6043956043956041,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0019",
+      "clip": "mooc_short",
+      "task_type": "CMQ",
+      "question": "画面迷宫中的白色大圆点，语音说吃下它会怎样？",
+      "pool_size": 18,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.28831417624521083,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.25
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.28831417624521083,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.25
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.28831417624521083,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.25
+      }
+    },
+    {
+      "id": "ceqa-v05-0020",
+      "clip": "mooc_short",
+      "task_type": "CMQ",
+      "question": "画面中出现的鬼怪形象，语音把它们称为什么？",
+      "pool_size": 18,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5145945945945943,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.25
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5145945945945943,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.25
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5145945945945943,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.14285714285714285
+      }
+    },
+    {
+      "id": "ceqa-v05-0021",
+      "clip": "mooc_short",
+      "task_type": "CMQ",
+      "question": "语音说豆子有两个种类，画面中能区分出的豆子形态有哪两种？",
+      "pool_size": 18,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.41999999999999993,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.41999999999999993,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.41999999999999993,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0022",
+      "clip": "mooc_short",
+      "task_type": "CMQ",
+      "question": "语音讲“吃更多的豆子”时，画面底部显示的分数是多少？",
+      "pool_size": 18,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0023",
+      "clip": "mooc_short",
+      "task_type": "CMQ",
+      "question": "画面左上角写的是“吃豆人游戏”，语音说这是第几个现实生活中的任务？",
+      "pool_size": 18,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0024",
+      "clip": "mooc_short",
+      "task_type": "MQ",
+      "question": "小黄人怎样做才能吃到更多豆子并让自身变强？",
+      "pool_size": 18,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0025",
+      "clip": "mooc_short",
+      "task_type": "MQ",
+      "question": "小黄人在格子世界里生活时会遇到什么威胁？",
+      "pool_size": 18,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 0.5,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 0.5,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 0.5,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      }
+    },
+    {
+      "id": "ceqa-v05-0026",
+      "clip": "mooc_short",
+      "task_type": "MQ",
+      "question": "课程从哪些方面介绍了吃豆人这个任务？",
+      "pool_size": 18,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5145945945945943,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5145945945945943,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5145945945945943,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      }
+    },
+    {
+      "id": "ceqa-v06-0001",
+      "clip": "fudan_p1",
+      "task_type": "FQ",
+      "question": "搜索问题的第一个基本元素是什么？",
+      "pool_size": 97,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.25
+      }
+    },
+    {
+      "id": "ceqa-v06-0002",
+      "clip": "fudan_p1",
+      "task_type": "FQ",
+      "question": "状态空间本质上是什么的集合？",
+      "pool_size": 97,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0003",
+      "clip": "fudan_p1",
+      "task_type": "FQ",
+      "question": "课程说每个状态描绘的是什么？",
+      "pool_size": 97,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.6303317535545018,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.6303317535545018,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.6303317535545018,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0004",
+      "clip": "fudan_p1",
+      "task_type": "FQ",
+      "question": "搜索问题的第二个基本元素是什么？",
+      "pool_size": 97,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.047500000000000056,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.125
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.047500000000000056,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.125
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.25
+      }
+    },
+    {
+      "id": "ceqa-v06-0005",
+      "clip": "fudan_p1",
+      "task_type": "FQ",
+      "question": "智能体在某个状态下采取动作后，状态之间会形成什么关系？",
+      "pool_size": 97,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5090909090909089,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5090909090909089,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5090909090909089,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0006",
+      "clip": "fudan_p1",
+      "task_type": "FQ",
+      "question": "在吃豆人游戏中，如果某个动作不允许发生，小黄人会怎样？",
+      "pool_size": 97,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.2601156069364194,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.2601156069364194,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0007",
+      "clip": "fudan_p1",
+      "task_type": "FQ",
+      "question": "对吃豆人游戏而言，状态集合对应什么？",
+      "pool_size": 97,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.25
+      }
+    },
+    {
+      "id": "ceqa-v06-0008",
+      "clip": "fudan_p1",
+      "task_type": "FQ",
+      "question": "课程把吃豆人地图简化成了几乘几的格子空间？",
+      "pool_size": 97,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.2
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.2
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.08720000000000028,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0009",
+      "clip": "fudan_p1",
+      "task_type": "FQ",
+      "question": "吃豆人建模中，每一步的损耗被设为多少？",
+      "pool_size": 97,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5937499999999923,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.16666666666666666
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5937499999999923,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.16666666666666666
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.10556701030927844,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      }
+    },
+    {
+      "id": "ceqa-v06-0010",
+      "clip": "fudan_p1",
+      "task_type": "TQ",
+      "question": "课程从第几秒开始讲解第一个章节？",
+      "pool_size": 97,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0011",
+      "clip": "fudan_p1",
+      "task_type": "TQ",
+      "question": "课程把这类问题称为“搜索问题”在第几秒？",
+      "pool_size": 97,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0012",
+      "clip": "fudan_p1",
+      "task_type": "TQ",
+      "question": "“主要有四大元素”出现在第几秒？",
+      "pool_size": 97,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0013",
+      "clip": "fudan_p1",
+      "task_type": "TQ",
+      "question": "提出第二个元素“后继函数”在第几秒？",
+      "pool_size": 97,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0014",
+      "clip": "fudan_p1",
+      "task_type": "TQ",
+      "question": "说明问题从哪一个状态开始在第几秒？",
+      "pool_size": 97,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0015",
+      "clip": "fudan_p1",
+      "task_type": "TQ",
+      "question": "说明到达结束状态后游戏终止在第几秒？",
+      "pool_size": 97,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.04499999999999993,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.04499999999999993,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.04499999999999993,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0016",
+      "clip": "fudan_p1",
+      "task_type": "TQ",
+      "question": "说明吃豆人的状态集合是画面截图在第几秒？",
+      "pool_size": 97,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0017",
+      "clip": "fudan_p1",
+      "task_type": "TQ",
+      "question": "说明左下角只能向上或向右移动在第几秒？",
+      "pool_size": 97,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5393258426966296,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5393258426966296,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0018",
+      "clip": "fudan_p1",
+      "task_type": "CMQ",
+      "question": "语音称第二个元素为后继函数，幻灯片上这一项的完整标题是什么？",
+      "pool_size": 97,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0019",
+      "clip": "fudan_p1",
+      "task_type": "CMQ",
+      "question": "语音说每走一步损耗都是 1.0，幻灯片“损耗”一栏写的是什么？",
+      "pool_size": 97,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5937499999999923,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5937499999999923,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0020",
+      "clip": "fudan_p1",
+      "task_type": "CMQ",
+      "question": "语音说左下角只能向上或向右，幻灯片上这两个动作标注的代价是多少？",
+      "pool_size": 97,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5393258426966296,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5393258426966296,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0021",
+      "clip": "fudan_p1",
+      "task_type": "CMQ",
+      "question": "语音说往常玩家怎样控制画面中的小黄人行动？",
+      "pool_size": 97,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5463414634146336,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5463414634146336,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5463414634146336,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0022",
+      "clip": "fudan_p1",
+      "task_type": "CMQ",
+      "question": "从举吃豆人例子到讲解鬼怪前，画面底部显示的分数是否变化？",
+      "pool_size": 97,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5369127516778521,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5369127516778521,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5369127516778521,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0023",
+      "clip": "fudan_p1",
+      "task_type": "CMQ",
+      "question": "语音说小黄人可采取上下左右四个方向，幻灯片“动作空间”写的是什么？",
+      "pool_size": 97,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.6727272727272701,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.6727272727272701,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.6727272727272701,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0024",
+      "clip": "fudan_p1",
+      "task_type": "CMQ",
+      "question": "语音说小黄人在三乘三的格子空间里，幻灯片“状态空间”用哪种图形表示？",
+      "pool_size": 97,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.2
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.2
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.2
+      }
+    },
+    {
+      "id": "ceqa-v06-0025",
+      "clip": "fudan_p1",
+      "task_type": "MQ",
+      "question": "吃豆人例子里，状态空间是如何由格子构成的？",
+      "pool_size": 97,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5544303797468352,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.2
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5544303797468352,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.2
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.22986677271823433,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      }
+    },
+    {
+      "id": "ceqa-v06-0026",
+      "clip": "fudan_p1",
+      "task_type": "MQ",
+      "question": "为什么小黄人在左下角只能向上或向右移动？",
+      "pool_size": 97,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.3003663003662974,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.3003663003662974,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0027",
+      "clip": "fudan_p1",
+      "task_type": "MQ",
+      "question": "课程如何用搜索问题四要素为吃豆人建模？",
+      "pool_size": 97,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 0.6666666666666666,
+        "tiou": 0.375,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 0.6666666666666666,
+        "tiou": 0.375,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.375,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0031",
+      "clip": "fudan_p6",
+      "task_type": "FQ",
+      "question": "搜索算法中用来保存已被发现但尚未访问节点的数据结构是什么？",
+      "pool_size": 61,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0032",
+      "clip": "fudan_p6",
+      "task_type": "FQ",
+      "question": "节点“扩展”指的是什么操作？",
+      "pool_size": 61,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.2
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.2
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.25
+      }
+    },
+    {
+      "id": "ceqa-v06-0033",
+      "clip": "fudan_p6",
+      "task_type": "FQ",
+      "question": "节点“生成”指的是什么操作？",
+      "pool_size": 61,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0034",
+      "clip": "fudan_p6",
+      "task_type": "FQ",
+      "question": "不同搜索算法的差别主要在哪里？",
+      "pool_size": 61,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.7777777777777778,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.7777777777777778,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.7777777777777778,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0035",
+      "clip": "fudan_p6",
+      "task_type": "FQ",
+      "question": "深度优先搜索从边缘中取节点的策略是什么？",
+      "pool_size": 61,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0036",
+      "clip": "fudan_p6",
+      "task_type": "FQ",
+      "question": "深度优先搜索用什么数据结构来实现边缘？",
+      "pool_size": 61,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.07777777777777778,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.07777777777777778,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.07777777777777778,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0037",
+      "clip": "fudan_p6",
+      "task_type": "FQ",
+      "question": "堆栈的插入和弹出操作都在哪里完成？",
+      "pool_size": 61,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5454545454545454,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5454545454545454,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5454545454545454,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      }
+    },
+    {
+      "id": "ceqa-v06-0038",
+      "clip": "fudan_p6",
+      "task_type": "TQ",
+      "question": "课程从第几秒开始介绍具体的搜索算法？",
+      "pool_size": 61,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0039",
+      "clip": "fudan_p6",
+      "task_type": "TQ",
+      "question": "介绍 Fringe 数据结构在第几秒？",
+      "pool_size": 61,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.2
+      }
+    },
+    {
+      "id": "ceqa-v06-0040",
+      "clip": "fudan_p6",
+      "task_type": "TQ",
+      "question": "开始介绍深度优先搜索在第几秒？",
+      "pool_size": 61,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0041",
+      "clip": "fudan_p6",
+      "task_type": "TQ",
+      "question": "讲解“深度”的定义在第几秒？",
+      "pool_size": 61,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4166666666666667,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4166666666666667,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4166666666666667,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0042",
+      "clip": "fudan_p6",
+      "task_type": "TQ",
+      "question": "讲用后进先出栈实现在第几秒？",
+      "pool_size": 61,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0043",
+      "clip": "fudan_p6",
+      "task_type": "TQ",
+      "question": "开始演示深度优先搜索在第几秒？",
+      "pool_size": 61,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.03333333333333333,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.03333333333333333,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.03333333333333333,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      }
+    },
+    {
+      "id": "ceqa-v06-0044",
+      "clip": "fudan_p6",
+      "task_type": "CMQ",
+      "question": "语音把 Fringe 称为核心数据结构，幻灯片对“搜索边缘”的定义是什么？",
+      "pool_size": 61,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.25
+      }
+    },
+    {
+      "id": "ceqa-v06-0045",
+      "clip": "fudan_p6",
+      "task_type": "CMQ",
+      "question": "语音解释“扩展”是取边缘节点并发现邻居，幻灯片上“生成”一行写的是什么？",
+      "pool_size": 61,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.2
+      }
+    },
+    {
+      "id": "ceqa-v06-0046",
+      "clip": "fudan_p6",
+      "task_type": "CMQ",
+      "question": "语音介绍深度优先搜索时，幻灯片标题里给出的英文全称是什么？",
+      "pool_size": 61,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0047",
+      "clip": "fudan_p6",
+      "task_type": "CMQ",
+      "question": "语音提到“已经访问过的节点集合”，演示页面用哪个英文标签表示它？",
+      "pool_size": 61,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.2
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.2
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.25
+      }
+    },
+    {
+      "id": "ceqa-v06-0048",
+      "clip": "fudan_p6",
+      "task_type": "CMQ",
+      "question": "语音说演示会关注边缘与已访问集合，演示页面中表示搜索边缘的英文标签是什么？",
+      "pool_size": 61,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.03713527851458886,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.03713527851458886,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0049",
+      "clip": "fudan_p6",
+      "task_type": "MQ",
+      "question": "为什么深度优先搜索用堆栈就能保证每次取到最深的节点？",
+      "pool_size": 61,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.07777777777777778,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.07777777777777778,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.07777777777777778,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0050",
+      "clip": "fudan_p6",
+      "task_type": "MQ",
+      "question": "节点扩展与节点生成的区别是什么？",
+      "pool_size": 61,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.6,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.6,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.6,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    }
+  ],
+  "test": [
+    {
+      "id": "ceqa-v05-0031",
+      "clip": "mooc_clip",
+      "task_type": "FQ",
+      "question": "智能体采取一个动作之后，会去到哪里？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5431034482758621,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5431034482758621,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5431034482758621,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0032",
+      "clip": "mooc_clip",
+      "task_type": "FQ",
+      "question": "智能体采取的动作一般与什么相关联？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5714285714285713,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5714285714285713,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5714285714285713,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0033",
+      "clip": "mooc_clip",
+      "task_type": "FQ",
+      "question": "课程提到的第三个基本元素是什么？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      }
+    },
+    {
+      "id": "ceqa-v05-0034",
+      "clip": "mooc_clip",
+      "task_type": "FQ",
+      "question": "开始状态告诉我们的信息是什么？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.46153846153846134,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.46153846153846134,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.46153846153846134,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0035",
+      "clip": "mooc_clip",
+      "task_type": "FQ",
+      "question": "每个问题的解决都会从哪里开始？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.6451612903225804,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.6451612903225804,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.6451612903225804,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0036",
+      "clip": "mooc_clip",
+      "task_type": "FQ",
+      "question": "第四个基本元素主要用来判断什么？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.3100775193798445,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.3100775193798445,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.3100775193798445,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0037",
+      "clip": "mooc_clip",
+      "task_type": "FQ",
+      "question": "如果智能体到达了结束状态，当前问题会怎样？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.34965034965034975,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      }
+    },
+    {
+      "id": "ceqa-v05-0038",
+      "clip": "mooc_clip",
+      "task_type": "FQ",
+      "question": "课程讲完四个基本元素后，接下来从什么角度说明搜索问题？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.16307692307692342,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.16307692307692342,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.16307692307692342,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0039",
+      "clip": "mooc_clip",
+      "task_type": "FQ",
+      "question": "课程把刚才所讲的内容称为什么？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.49038461538461475,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.49038461538461475,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.49038461538461475,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0040",
+      "clip": "mooc_clip",
+      "task_type": "FQ",
+      "question": "课程从哪个游戏开始讲解搜索问题的建模？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5369127516778528,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.14285714285714285
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5369127516778528,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.14285714285714285
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0041",
+      "clip": "mooc_clip",
+      "task_type": "FQ",
+      "question": "课程说吃豆人在游戏类型上属于什么？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.02756756756756746,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      }
+    },
+    {
+      "id": "ceqa-v05-0042",
+      "clip": "mooc_clip",
+      "task_type": "FQ",
+      "question": "课程说小黄人在吃豆人世界中扮演什么角色？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.43010752688171905,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.43010752688171905,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.43010752688171905,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      }
+    },
+    {
+      "id": "ceqa-v05-0043",
+      "clip": "mooc_clip",
+      "task_type": "FQ",
+      "question": "幻灯片中“状态/状态空间”这一项下面有几条子说明？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      }
+    },
+    {
+      "id": "ceqa-v05-0044",
+      "clip": "mooc_clip",
+      "task_type": "FQ",
+      "question": "小黄人在什么情况下会马上死亡？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4299999999999997,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4299999999999997,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4299999999999997,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0045",
+      "clip": "mooc_clip",
+      "task_type": "FQ",
+      "question": "幻灯片中哪一项元素的括号里同时出现“动作”和“损耗”？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.07710843373493974,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0046",
+      "clip": "mooc_clip",
+      "task_type": "FQ",
+      "question": "游戏画面中一共出现了几只鬼怪？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0047",
+      "clip": "mooc_clip",
+      "task_type": "FQ",
+      "question": "在吃豆人游戏中，鬼怪扮演什么角色？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.23140495867768673,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.23140495867768673,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.06540540540540545,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0048",
+      "clip": "mooc_clip",
+      "task_type": "FQ",
+      "question": "鬼怪在空间里会怎样活动？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4144736842105258,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4144736842105258,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4144736842105258,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      }
+    },
+    {
+      "id": "ceqa-v05-0049",
+      "clip": "mooc_clip",
+      "task_type": "FQ",
+      "question": "小黄人碰到鬼怪会有什么后果？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4299999999999997,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4299999999999997,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4299999999999997,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0050",
+      "clip": "mooc_clip",
+      "task_type": "FQ",
+      "question": "小黄人吃到大豆子后变成什么状态，从而能反吃鬼怪？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.3545454545454546,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.25
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.3545454545454546,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.25
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.05945945945945954,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.14285714285714285
+      }
+    },
+    {
+      "id": "ceqa-v05-0051",
+      "clip": "mooc_clip",
+      "task_type": "FQ",
+      "question": "幻灯片认为“状态”是用来描述什么的？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.07710843373493974,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0052",
+      "clip": "mooc_clip",
+      "task_type": "FQ",
+      "question": "幻灯片认为“状态空间”包含了什么？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0053",
+      "clip": "mooc_clip",
+      "task_type": "FQ",
+      "question": "幻灯片认为“动作空间”表示什么？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0054",
+      "clip": "mooc_clip",
+      "task_type": "FQ",
+      "question": "幻灯片对“结束测试”的解释是什么？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0055",
+      "clip": "mooc_clip",
+      "task_type": "FQ",
+      "question": "画面左上角显示的课程中文名称是什么？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      }
+    },
+    {
+      "id": "ceqa-v05-0056",
+      "clip": "mooc_clip",
+      "task_type": "FQ",
+      "question": "游戏画面底部的分数标签（英文）是什么？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.16666666666666666
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.16666666666666666
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0057",
+      "clip": "mooc_clip",
+      "task_type": "FQ",
+      "question": "分数标签后面的数值是多少？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0058",
+      "clip": "mooc_clip",
+      "task_type": "TQ",
+      "question": "片段开头从第几秒开始讲智能体采取动作？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0059",
+      "clip": "mooc_clip",
+      "task_type": "TQ",
+      "question": "“它会去到下一个状态”这句出现在第几秒？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0060",
+      "clip": "mooc_clip",
+      "task_type": "TQ",
+      "question": "提到动作会让状态形成跳转关系的时间段是？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0061",
+      "clip": "mooc_clip",
+      "task_type": "TQ",
+      "question": "说明动作与损耗相关联的时间段是？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0062",
+      "clip": "mooc_clip",
+      "task_type": "TQ",
+      "question": "提出第三个基本元素是开始状态在第几秒？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0063",
+      "clip": "mooc_clip",
+      "task_type": "TQ",
+      "question": "解释开始状态含义的时间段是？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.46153846153846134,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.46153846153846134,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.46153846153846134,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0064",
+      "clip": "mooc_clip",
+      "task_type": "TQ",
+      "question": "说明每个问题的解决都从开始状态开始的时间段？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.6451612903225804,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.6451612903225804,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.6451612903225804,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0065",
+      "clip": "mooc_clip",
+      "task_type": "TQ",
+      "question": "提出第四个基本元素在第几秒？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0066",
+      "clip": "mooc_clip",
+      "task_type": "TQ",
+      "question": "判断智能体到达状态是否为结束状态的时间段？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4382022471910106,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4382022471910106,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4382022471910106,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0067",
+      "clip": "mooc_clip",
+      "task_type": "TQ",
+      "question": "说明到达结束状态后问题终止在第几秒？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.049333333333333305,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.049333333333333305,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.049333333333333305,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0068",
+      "clip": "mooc_clip",
+      "task_type": "TQ",
+      "question": "回顾“刚才讲的是搜索问题的基本设定”出现在第几秒？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5096153846153852,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5096153846153852,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5096153846153852,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0069",
+      "clip": "mooc_clip",
+      "task_type": "TQ",
+      "question": "提出从实际问题出发看搜索问题如何建模在第几秒？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5789473684210531,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5789473684210531,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5789473684210531,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.2
+      }
+    },
+    {
+      "id": "ceqa-v05-0070",
+      "clip": "mooc_clip",
+      "task_type": "TQ",
+      "question": "课程开始用吃豆人举例在第几秒？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5369127516778528,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5369127516778528,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5369127516778528,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      }
+    },
+    {
+      "id": "ceqa-v05-0071",
+      "clip": "mooc_clip",
+      "task_type": "TQ",
+      "question": "评价吃豆人是经典小游戏出现在第几秒？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      }
+    },
+    {
+      "id": "ceqa-v05-0072",
+      "clip": "mooc_clip",
+      "task_type": "TQ",
+      "question": "介绍主角是小黄人的时间段？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.43010752688171905,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.43010752688171905,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.43010752688171905,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0073",
+      "clip": "mooc_clip",
+      "task_type": "TQ",
+      "question": "说明小黄人在格子世界生活的时间段？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0074",
+      "clip": "mooc_clip",
+      "task_type": "TQ",
+      "question": "提出目标是吃更多豆子在第几秒？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5326086956521733,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5326086956521733,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5326086956521733,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0075",
+      "clip": "mooc_clip",
+      "task_type": "TQ",
+      "question": "说明豆子有两个种类在第几秒？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.38211382113821035,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.38211382113821035,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.38211382113821035,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0076",
+      "clip": "mooc_clip",
+      "task_type": "TQ",
+      "question": "说明大豆子带来超级状态的时间段？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0077",
+      "clip": "mooc_clip",
+      "task_type": "TQ",
+      "question": "提到敌人鬼怪在第几秒？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4710743801652892,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4710743801652892,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4710743801652892,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0078",
+      "clip": "mooc_clip",
+      "task_type": "TQ",
+      "question": "说明鬼怪遵循行为模式在空间游荡的时间段？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4144736842105258,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4144736842105258,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.38157894736842235,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0079",
+      "clip": "mooc_clip",
+      "task_type": "TQ",
+      "question": "说明碰到鬼怪会马上死亡的时间段？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4299999999999997,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4299999999999997,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.3200000000000003,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0080",
+      "clip": "mooc_clip",
+      "task_type": "CMQ",
+      "question": "语音说“第四个基本元素”，画面幻灯片上这一项的标题原文是哪四个字？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0081",
+      "clip": "mooc_clip",
+      "task_type": "CMQ",
+      "question": "语音提到的第三个元素“开始状态”，幻灯片给它的解释文字是什么？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0082",
+      "clip": "mooc_clip",
+      "task_type": "CMQ",
+      "question": "幻灯片“后继函数”括号中的两项，语音说明哪一项与动作相关联？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5714285714285713,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5714285714285713,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5714285714285713,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0083",
+      "clip": "mooc_clip",
+      "task_type": "CMQ",
+      "question": "语音说动作会让状态之间产生一种关系，幻灯片对这种关系的表述是什么？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0084",
+      "clip": "mooc_clip",
+      "task_type": "CMQ",
+      "question": "语音在讲智能体采取动作时，幻灯片把“某一状态下可以采取的动作集合”称为什么？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.42857142857142866,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.42857142857142866,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.42857142857142866,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0085",
+      "clip": "mooc_clip",
+      "task_type": "CMQ",
+      "question": "语音称第三个元素是开始状态，按画面清单它排在第几项？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0086",
+      "clip": "mooc_clip",
+      "task_type": "CMQ",
+      "question": "片段开头讲动作与状态时，画面显示的是哪一页幻灯片？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.35795454545454547,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.35795454545454547,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.35795454545454547,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      }
+    },
+    {
+      "id": "ceqa-v05-0087",
+      "clip": "mooc_clip",
+      "task_type": "CMQ",
+      "question": "语音开始用吃豆人举例时，画面左上角显示的游戏名称是什么？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5369127516778528,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5369127516778528,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5369127516778528,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0088",
+      "clip": "mooc_clip",
+      "task_type": "CMQ",
+      "question": "语音说“目标就是吃更多的豆子”时，画面底部的分数是多少？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5326086956521733,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5326086956521733,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5326086956521733,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0089",
+      "clip": "mooc_clip",
+      "task_type": "CMQ",
+      "question": "语音讲到鬼怪时，画面中的鬼怪是什么颜色？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.20394736842105185,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.14285714285714285
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.20394736842105185,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.14285714285714285
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.08216216216216214,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0090",
+      "clip": "mooc_clip",
+      "task_type": "CMQ",
+      "question": "画面中黄色的圆脸角色，语音称它为什么？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.050270270270270256,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.050270270270270256,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.050270270270270256,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0091",
+      "clip": "mooc_clip",
+      "task_type": "CMQ",
+      "question": "画面迷宫中的白色大圆点，语音说对应哪种豆子、有什么作用？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.35714285714285804,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.16666666666666666
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.35714285714285804,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.16666666666666666
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.0454054054054054,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0092",
+      "clip": "mooc_clip",
+      "task_type": "CMQ",
+      "question": "画面中橙色和蓝色的怪物，语音把它们称为什么？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.06540540540540545,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.06540540540540545,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0093",
+      "clip": "mooc_clip",
+      "task_type": "CMQ",
+      "question": "结合画面中大小不同的两种豆子，语音把它们分别称为什么？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.38211382113821035,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.38211382113821035,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.06648648648648652,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.125
+      }
+    },
+    {
+      "id": "ceqa-v05-0094",
+      "clip": "mooc_clip",
+      "task_type": "CMQ",
+      "question": "语音说智能体动作后会到下一个状态，幻灯片清单里与状态转换最相关的元素是？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.35795454545454547,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.35795454545454547,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.35795454545454547,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0095",
+      "clip": "mooc_clip",
+      "task_type": "CMQ",
+      "question": "语音讲解搜索问题时，画面左上角出现的课程英文标识是什么？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.6666666666666666,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.6666666666666666,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.6666666666666666,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0096",
+      "clip": "mooc_clip",
+      "task_type": "CMQ",
+      "question": "语音最后一句“那么往常我们看”未说完时，画面显示的是什么？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0097",
+      "clip": "mooc_clip",
+      "task_type": "CMQ",
+      "question": "语音说明小黄人碰到鬼怪会死亡时，画面是幻灯片还是游戏画面？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4299999999999997,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4299999999999997,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4299999999999997,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      }
+    },
+    {
+      "id": "ceqa-v05-0098",
+      "clip": "mooc_clip",
+      "task_type": "MQ",
+      "question": "小黄人吃到什么之后能反过来吃掉鬼怪？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5164835164835152,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5164835164835152,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.05945945945945954,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.2
+      }
+    },
+    {
+      "id": "ceqa-v05-0099",
+      "clip": "mooc_clip",
+      "task_type": "MQ",
+      "question": "小黄人碰到鬼怪通常会死，什么情况下它反而能吃掉鬼怪？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4299999999999997,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4299999999999997,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 0.5,
+        "tiou": 0.4299999999999997,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0100",
+      "clip": "mooc_clip",
+      "task_type": "MQ",
+      "question": "智能体到达结束状态前后，结束判断与游戏进程如何配合？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.24299065420560723,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.24299065420560723,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.24299065420560723,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.25
+      }
+    },
+    {
+      "id": "ceqa-v05-0101",
+      "clip": "mooc_clip",
+      "task_type": "MQ",
+      "question": "开始状态在搜索问题求解中起什么作用？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.3149606299212598,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.3149606299212598,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.3149606299212598,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0102",
+      "clip": "mooc_clip",
+      "task_type": "MQ",
+      "question": "智能体采取动作会同时带来哪两方面的结果？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5431034482758621,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5431034482758621,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5714285714285713,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v05-0103",
+      "clip": "mooc_clip",
+      "task_type": "MQ",
+      "question": "幻灯片把“后继函数”展开成了哪两部分说明？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      }
+    },
+    {
+      "id": "ceqa-v05-0104",
+      "clip": "mooc_clip",
+      "task_type": "MQ",
+      "question": "结合目标与豆子种类，小黄人靠什么变强？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 0.5,
+        "tiou": 0.5326086956521733,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.2
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 0.5,
+        "tiou": 0.5326086956521733,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.2
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.04972972972972963,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      }
+    },
+    {
+      "id": "ceqa-v05-0105",
+      "clip": "mooc_clip",
+      "task_type": "MQ",
+      "question": "课程从四要素过渡到吃豆人例子的逻辑是什么？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.17567567567567569,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.25
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.17567567567567569,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.25
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.17567567567567569,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      }
+    },
+    {
+      "id": "ceqa-v05-0106",
+      "clip": "mooc_clip",
+      "task_type": "MQ",
+      "question": "鬼怪的行为模式与小黄人的死亡规则如何共同构成游戏威胁？",
+      "pool_size": 58,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4299999999999997,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4299999999999997,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.10810810810810811,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.14285714285714285
+      }
+    },
+    {
+      "id": "ceqa-v06-0054",
+      "clip": "fudan_p7",
+      "task_type": "FQ",
+      "question": "前几节介绍的深度优先、广度优先、迭代加深算法默认每步代价是多少？",
+      "pool_size": 69,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5480769230769235,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5480769230769235,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5480769230769235,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      }
+    },
+    {
+      "id": "ceqa-v06-0055",
+      "clip": "fudan_p7",
+      "task_type": "FQ",
+      "question": "课程说现实中不同动作的损耗有什么特点？",
+      "pool_size": 69,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.25
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.25
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0056",
+      "clip": "fudan_p7",
+      "task_type": "FQ",
+      "question": "新搜索算法要在图上找到什么样的路径？",
+      "pool_size": 69,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.607843137254902,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.607843137254902,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.607843137254902,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0057",
+      "clip": "fudan_p7",
+      "task_type": "FQ",
+      "question": "这个新搜索算法的名称是什么？",
+      "pool_size": 69,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0058",
+      "clip": "fudan_p7",
+      "task_type": "FQ",
+      "question": "一致代价搜索每次从边缘中取出哪个节点？",
+      "pool_size": 69,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4324324324324337,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4324324324324337,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4324324324324337,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0059",
+      "clip": "fudan_p7",
+      "task_type": "FQ",
+      "question": "一致代价搜索用哪种数据结构实现边缘？",
+      "pool_size": 69,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5119047619047629,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5119047619047629,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5119047619047629,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0060",
+      "clip": "fudan_p7",
+      "task_type": "FQ",
+      "question": "节点的累计代价值如何计算？",
+      "pool_size": 69,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.04785894206549118,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.04785894206549118,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5473684210526334,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0061",
+      "clip": "fudan_p7",
+      "task_type": "TQ",
+      "question": "课程回顾前几节搜索算法在第几秒？",
+      "pool_size": 69,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0062",
+      "clip": "fudan_p7",
+      "task_type": "TQ",
+      "question": "指出三种算法默认代价相同在第几秒？",
+      "pool_size": 69,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5480769230769235,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5480769230769235,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5480769230769235,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0063",
+      "clip": "fudan_p7",
+      "task_type": "TQ",
+      "question": "提出需要新的搜索算法在第几秒？",
+      "pool_size": 69,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0064",
+      "clip": "fudan_p7",
+      "task_type": "TQ",
+      "question": "给出“一致代价搜索算法”名称在第几秒？",
+      "pool_size": 69,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.25
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.25
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      }
+    },
+    {
+      "id": "ceqa-v06-0065",
+      "clip": "fudan_p7",
+      "task_type": "TQ",
+      "question": "说明用优先队列实现在第几秒？",
+      "pool_size": 69,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0066",
+      "clip": "fudan_p7",
+      "task_type": "CMQ",
+      "question": "语音说现实中动作损耗不同，幻灯片对广度优先搜索的局限怎么写的？",
+      "pool_size": 69,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.40559440559440546,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.40559440559440546,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.40559440559440546,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0067",
+      "clip": "fudan_p7",
+      "task_type": "CMQ",
+      "question": "语音说 UCS 每次取累计代价最小的节点，幻灯片“搜索策略”一行怎么写的？",
+      "pool_size": 69,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4324324324324337,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4324324324324337,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4324324324324337,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0068",
+      "clip": "fudan_p7",
+      "task_type": "CMQ",
+      "question": "语音介绍一致代价搜索时，幻灯片标题里给出的英文全称是什么？",
+      "pool_size": 69,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.02166246851385396,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.02166246851385396,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0069",
+      "clip": "fudan_p7",
+      "task_type": "CMQ",
+      "question": "语音算出节点 Q 的累计代价是 16，演示画面上出现的数值是多少？",
+      "pool_size": 69,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.3428571428571423,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.3428571428571423,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.3428571428571423,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0070",
+      "clip": "fudan_p7",
+      "task_type": "CMQ",
+      "question": "语音使用 Fringe 这个词，幻灯片上对应的中文术语是什么？",
+      "pool_size": 69,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0071",
+      "clip": "fudan_p7",
+      "task_type": "MQ",
+      "question": "为什么一致代价搜索用优先队列来实现？",
+      "pool_size": 69,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.2205128205128211,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.2205128205128211,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.2205128205128211,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0072",
+      "clip": "fudan_p7",
+      "task_type": "MQ",
+      "question": "演示中节点 Q 的累计代价 16 是怎么算出来的？",
+      "pool_size": 69,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.26470588235294085,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.26470588235294085,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.26470588235294085,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0077",
+      "clip": "fudan_p8",
+      "task_type": "FQ",
+      "question": "第一章介绍的深度优先、广度优先、一致代价、迭代加深算法的共同点是什么？",
+      "pool_size": 79,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.2559726962457338,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.2559726962457338,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.15358361774744034,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0078",
+      "clip": "fudan_p8",
+      "task_type": "FQ",
+      "question": "深度优先和广度优先从边缘取节点时考虑什么指标？",
+      "pool_size": 79,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.19269776876267772,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.19269776876267772,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.19269776876267772,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.2
+      }
+    },
+    {
+      "id": "ceqa-v06-0079",
+      "clip": "fudan_p8",
+      "task_type": "FQ",
+      "question": "一致代价搜索从边缘取节点时考虑什么指标？",
+      "pool_size": 79,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.3535353535353537,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.3535353535353537,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.3535353535353537,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0080",
+      "clip": "fudan_p8",
+      "task_type": "FQ",
+      "question": "只考虑历史信息的搜索算法统称为什么？",
+      "pool_size": 79,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.37777777777777843,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.37777777777777843,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.37777777777777843,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0081",
+      "clip": "fudan_p8",
+      "task_type": "FQ",
+      "question": "启发式函数的主要功能是什么？",
+      "pool_size": 79,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.24152542372881258,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.24152542372881258,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.24152542372881258,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0082",
+      "clip": "fudan_p8",
+      "task_type": "FQ",
+      "question": "曼哈顿距离如何计算？",
+      "pool_size": 79,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0083",
+      "clip": "fudan_p8",
+      "task_type": "TQ",
+      "question": "提出搜索算法的共同点在第几秒？",
+      "pool_size": 79,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.18771331058020474,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.18771331058020474,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.18771331058020474,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0084",
+      "clip": "fudan_p8",
+      "task_type": "TQ",
+      "question": "说明深度优先/广度优先看深度在第几秒？",
+      "pool_size": 79,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0912778904665313,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0912778904665313,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.17927272727272725,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.125
+      }
+    },
+    {
+      "id": "ceqa-v06-0085",
+      "clip": "fudan_p8",
+      "task_type": "TQ",
+      "question": "提出“无信息搜索算法”在第几秒？",
+      "pool_size": 79,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.37777777777777843,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.37777777777777843,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.37777777777777843,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0086",
+      "clip": "fudan_p8",
+      "task_type": "TQ",
+      "question": "引出启发式函数在第几秒？",
+      "pool_size": 79,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.25
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.25
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.25
+      }
+    },
+    {
+      "id": "ceqa-v06-0087",
+      "clip": "fudan_p8",
+      "task_type": "TQ",
+      "question": "介绍罗马尼亚旅游例子在第几秒？",
+      "pool_size": 79,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0088",
+      "clip": "fudan_p8",
+      "task_type": "CMQ",
+      "question": "语音讲解曼哈顿距离的定义，幻灯片上给出的公式是什么？",
+      "pool_size": 79,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.13666666666666646,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.13666666666666646,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0089",
+      "clip": "fudan_p8",
+      "task_type": "CMQ",
+      "question": "语音讲解欧几里德距离，幻灯片上给出的公式是什么？",
+      "pool_size": 79,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.12399999999999996,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.12399999999999996,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0090",
+      "clip": "fudan_p8",
+      "task_type": "CMQ",
+      "question": "幻灯片“启发式例子：罗马尼亚旅游”中，启发式函数取的是什么距离？",
+      "pool_size": 79,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.06543019062338981,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0091",
+      "clip": "fudan_p8",
+      "task_type": "MQ",
+      "question": "为什么需要从无信息搜索发展到有信息搜索？",
+      "pool_size": 79,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.23890784982935132,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.23890784982935132,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.21345454545454537,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0092",
+      "clip": "fudan_p8",
+      "task_type": "MQ",
+      "question": "罗马尼亚例子中，A 城与 C 城到 Bucharest 的启发式值分别是多少？",
+      "pool_size": 79,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.2644255538382278,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.2644255538382278,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.2644255538382278,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0097",
+      "clip": "fudan_p10",
+      "task_type": "FQ",
+      "question": "上一小节介绍的基于启发式函数的搜索算法是什么？",
+      "pool_size": 92,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4444444444444444,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4444444444444444,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.5677039529015979,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0098",
+      "clip": "fudan_p10",
+      "task_type": "FQ",
+      "question": "贪心搜索为什么会陷入局部最优？",
+      "pool_size": 92,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.15606936416184977,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.15606936416184977,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.15606936416184977,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.125
+      }
+    },
+    {
+      "id": "ceqa-v06-0099",
+      "clip": "fudan_p10",
+      "task_type": "FQ",
+      "question": "A* 算法同时考虑哪两个维度的信息？",
+      "pool_size": 92,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.19240000000000002,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.19240000000000002,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.19240000000000002,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0100",
+      "clip": "fudan_p10",
+      "task_type": "FQ",
+      "question": "A* 算法的估值函数 f(n) 等于什么？",
+      "pool_size": 92,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.6305732484076422,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.6305732484076422,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.6305732484076422,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0101",
+      "clip": "fudan_p10",
+      "task_type": "FQ",
+      "question": "A* 中 g(n) 表示什么？",
+      "pool_size": 92,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0102",
+      "clip": "fudan_p10",
+      "task_type": "FQ",
+      "question": "A* 中 h(n) 表示什么？",
+      "pool_size": 92,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.2
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.2
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      }
+    },
+    {
+      "id": "ceqa-v06-0103",
+      "clip": "fudan_p10",
+      "task_type": "FQ",
+      "question": "贪心搜索在选择节点时只使用哪个量？",
+      "pool_size": 92,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.25
+      }
+    },
+    {
+      "id": "ceqa-v06-0104",
+      "clip": "fudan_p10",
+      "task_type": "TQ",
+      "question": "回顾上一小节内容在第几秒？",
+      "pool_size": 92,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0105",
+      "clip": "fudan_p10",
+      "task_type": "TQ",
+      "question": "说明贪心搜索陷入局部最优在第几秒？",
+      "pool_size": 92,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.28272251308900526,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.28272251308900526,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.28272251308900526,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.125
+      }
+    },
+    {
+      "id": "ceqa-v06-0106",
+      "clip": "fudan_p10",
+      "task_type": "TQ",
+      "question": "提出 A* 算法在第几秒？",
+      "pool_size": 92,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.25
+      }
+    },
+    {
+      "id": "ceqa-v06-0107",
+      "clip": "fudan_p10",
+      "task_type": "TQ",
+      "question": "给出 f(n)=g(n)+h(n) 在第几秒？",
+      "pool_size": 92,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0108",
+      "clip": "fudan_p10",
+      "task_type": "TQ",
+      "question": "开始演示三种算法的例子在第几秒？",
+      "pool_size": 92,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.39072847682119155,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      }
+    },
+    {
+      "id": "ceqa-v06-0109",
+      "clip": "fudan_p10",
+      "task_type": "TQ",
+      "question": "说明最优路径总损耗为 6 在第几秒？",
+      "pool_size": 92,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0110",
+      "clip": "fudan_p10",
+      "task_type": "CMQ",
+      "question": "语音讲 A* 的 f(n)=g(n)+h(n)，幻灯片对 g(n) 和 h(n) 分别怎么解释？",
+      "pool_size": 92,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.6372549019607849,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.6372549019607849,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.3333333333333333
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.6372549019607849,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      }
+    },
+    {
+      "id": "ceqa-v06-0111",
+      "clip": "fudan_p10",
+      "task_type": "CMQ",
+      "question": "语音讲到演示例子时，幻灯片上 F(S)=0+6 的两个加数分别表示什么？",
+      "pool_size": 92,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.01456582633053226,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.01456582633053226,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0112",
+      "clip": "fudan_p10",
+      "task_type": "CMQ",
+      "question": "幻灯片示例中，目标节点 G 的 h 值标为多少？",
+      "pool_size": 92,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.16666666666666666
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.16666666666666666
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 1.0,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 0.2
+      }
+    },
+    {
+      "id": "ceqa-v06-0113",
+      "clip": "fudan_p10",
+      "task_type": "CMQ",
+      "question": "语音说最优算法只扩展路径上的节点，幻灯片中 A* 一行“扩展的节点”是哪些？",
+      "pool_size": 92,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4050632911392413,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.4050632911392413,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0114",
+      "clip": "fudan_p10",
+      "task_type": "MQ",
+      "question": "一致代价搜索、贪心搜索、A* 在选择节点时分别考虑什么？",
+      "pool_size": 92,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "pool_fixed": {
+        "hit8": 0.0,
+        "ecr": 0.0,
+        "tiou": 0.0,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.19640000000000002,
+        "tiou_hit": 0.0,
+        "pageacc": 0.0,
+        "mrr": 0.5
+      }
+    },
+    {
+      "id": "ceqa-v06-0115",
+      "clip": "fudan_p10",
+      "task_type": "MQ",
+      "question": "A* 相比贪心搜索和一致代价搜索的优势是什么？",
+      "pool_size": 92,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 0.5,
+        "tiou": 0.053109243697478936,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 0.5,
+        "tiou": 0.053109243697478936,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.19240000000000002,
+        "tiou_hit": 0.0,
+        "pageacc": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "id": "ceqa-v06-0116",
+      "clip": "fudan_p10",
+      "task_type": "MQ",
+      "question": "演示中从 S 到 G 的最优路径及总损耗是什么？",
+      "pool_size": 92,
+      "pool_has_gold": 1,
+      "baseline": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.41144414168937254,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "pool_fixed": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.41144414168937254,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      },
+      "ltr": {
+        "hit8": 1.0,
+        "ecr": 1.0,
+        "tiou": 0.41144414168937254,
+        "tiou_hit": 1.0,
+        "pageacc": 0.0,
+        "mrr": 1.0
+      }
+    }
+  ]
+}

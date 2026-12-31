@@ -1,0 +1,116 @@
+{
+  "data": "C:\\Users\\lenovo\\Desktop\\大创 zhixue\\zhixue-multimodal\\data\\ceqa\\ceqa_v0_6.jsonl",
+  "split_protocol": "official dev/test by clip; train on dev, test once",
+  "features": [
+    "fused",
+    "lex",
+    "cos",
+    "is_asr",
+    "is_page",
+    "lex_x_page",
+    "lex_x_asr",
+    "fused_rank",
+    "lex_rank",
+    "t_start_rel",
+    "t_end_rel",
+    "span_rel",
+    "from_end",
+    "text_len_log",
+    "q_len",
+    "q_bigram_cov",
+    "q_token_cov",
+    "time_intent",
+    "page_intent",
+    "modal_intent",
+    "time_x_center",
+    "page_x_page",
+    "expanded"
+  ],
+  "feature_weights": {
+    "fused": 0.21572,
+    "lex": 0.21572,
+    "cos": 0.0,
+    "is_asr": 0.05257,
+    "is_page": -0.05257,
+    "lex_x_page": 0.15189,
+    "lex_x_asr": 0.14932,
+    "fused_rank": -0.03688,
+    "lex_rank": -0.03688,
+    "t_start_rel": -0.50311,
+    "t_end_rel": -0.45278,
+    "span_rel": 0.22627,
+    "from_end": 0.45278,
+    "text_len_log": -0.13848,
+    "q_len": 0.0,
+    "q_bigram_cov": 0.94173,
+    "q_token_cov": 0.40755,
+    "time_intent": 0.0,
+    "page_intent": 0.0,
+    "modal_intent": 0.0,
+    "time_x_center": 0.18639,
+    "page_x_page": -0.66488,
+    "expanded": 0.0
+  },
+  "dev": {
+    "n": 73,
+    "pool_recall": 1.0,
+    "baseline": {
+      "n": 73,
+      "hit8": 0.9726,
+      "ecr": 0.9612,
+      "tiou": 0.7042,
+      "tiou_hit": 0.8493,
+      "pageacc": 0.1096,
+      "mrr": 0.7035
+    },
+    "pool_fixed": {
+      "n": 73,
+      "hit8": 0.9726,
+      "ecr": 0.9612,
+      "tiou": 0.7042,
+      "tiou_hit": 0.8493,
+      "pageacc": 0.1096,
+      "mrr": 0.7035
+    },
+    "ltr": {
+      "n": 73,
+      "hit8": 0.9178,
+      "ecr": 0.911,
+      "tiou": 0.6822,
+      "tiou_hit": 0.7945,
+      "pageacc": 0.3288,
+      "mrr": 0.7191
+    }
+  },
+  "test": {
+    "n": 131,
+    "pool_recall": 1.0,
+    "baseline": {
+      "n": 131,
+      "hit8": 0.8779,
+      "ecr": 0.8702,
+      "tiou": 0.5494,
+      "tiou_hit": 0.7481,
+      "pageacc": 0.2672,
+      "mrr": 0.7056
+    },
+    "pool_fixed": {
+      "n": 131,
+      "hit8": 0.8779,
+      "ecr": 0.8702,
+      "tiou": 0.5494,
+      "tiou_hit": 0.7481,
+      "pageacc": 0.2672,
+      "mrr": 0.7056
+    },
+    "ltr": {
+      "n": 131,
+      "hit8": 0.8855,
+      "ecr": 0.8817,
+      "tiou": 0.519,
+      "tiou_hit": 0.6947,
+      "pageacc": 0.2824,
+      "mrr": 0.7144
+    }
+  }
+}

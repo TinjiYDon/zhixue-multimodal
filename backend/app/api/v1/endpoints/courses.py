@@ -3,7 +3,12 @@ from fastapi import APIRouter, HTTPException
 from app.api.deps import CurrentUser
 from app.schemas.ask import AskRequest, AskResponse
 from app.schemas.course import CourseCreate, CourseRead
-from app.schemas.timeline import TimelineCue, TimelineResponse, TimelineSlide
+from app.schemas.timeline import (
+    TimelineCue,
+    TimelineIngestRequest,
+    TimelineResponse,
+    TimelineSlide,
+)
 from app.services import agent, course_service, timeline_store
 
 router = APIRouter()
@@ -48,6 +53,20 @@ async def load_fixture_timeline(course_id: str, _user: CurrentUser):
     return await timeline_store.ingest_job_result_to_timeline(course_id, None, use_fixture_on_fail=True)
 
 
+@router.post("/{course_id}/timeline/from-json", response_model=TimelineResponse, tags=["timeline"])
+async def load_json_timeline(course_id: str, body: TimelineIngestRequest, _user: CurrentUser):
+    """导入真实 ASR JSON（segments/slides）→ timeline + CMTEI。"""
+    result = {"segments": body.segments, "slides": body.slides}
+    tl = await timeline_store.ingest_job_result_to_timeline(
+        course_id, result, use_fixture_on_fail=False
+    )
+    if body.message:
+        tl.message = body.message
+        timeline_store.set_timeline(course_id, tl)
+        agent.index_from_timeline(tl)
+    return tl
+
+
 @router.get("/{course_id}", response_model=CourseRead)
 async def get_single_course(course_id: str):
     course = await course_service.get_course(course_id)
@@ -74,5 +93,21 @@ async def remove_course(course_id: str, _user: CurrentUser):
 
 @router.post("/{course_id}/ask", response_model=AskResponse, tags=["ask"])
 async def ask_course(course_id: str, body: AskRequest, _user: CurrentUser):
-    answer, sources = await agent.answer_question(course_id, body.question)
-    return AskResponse(course_id=course_id, answer=answer, sources=sources)
+    answer, sources, evidence, meta = await agent.answer_question(
+        course_id,
+        body.question,
+        method=body.method,
+        answer_mode=body.answer_mode,
+    )
+    return AskResponse(
+        course_id=course_id,
+        answer=answer,
+        sources=sources,
+        evidence=evidence,
+        retrieval=str(meta.get("retrieval", "cmtei")),
+        fusion_weights=dict(meta.get("fusion_weights") or {}),
+        abstained=bool(meta.get("abstained", False)),
+        confidence=meta.get("confidence"),
+        sufficiency=meta.get("sufficiency"),
+        conflicts=list(meta.get("conflicts") or []),
+    )

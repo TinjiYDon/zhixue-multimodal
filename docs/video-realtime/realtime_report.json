@@ -1,0 +1,309 @@
+{
+  "media": "C:\\Users\\lenovo\\Desktop\\大创 zhixue\\zhixue-multimodal\\backend\\tests\\fixtures\\realtime\\mooc_short.mp4",
+  "clip_sec": 35,
+  "asr_backend": "faster-whisper/tiny/cpu-int8",
+  "n_segments": 10,
+  "n_scene_pages": 3,
+  "preview_segments": [
+    {
+      "text": "我們看的第一個現實生活當中的任務就是吃豆人這樣有些",
+      "start": 0.0,
+      "end": 6.0
+    },
+    {
+      "text": "這是一個很經典的小遊戲",
+      "start": 6.0,
+      "end": 8.0
+    },
+    {
+      "text": "在世界當中我們有個主角也就是小黃人",
+      "start": 8.0,
+      "end": 12.0
+    },
+    {
+      "text": "它在這個隔子世界裡面來進行生活",
+      "start": 12.0,
+      "end": 16.0
+    },
+    {
+      "text": "對它來說目標就是吃更多的豆子",
+      "start": 16.0,
+      "end": 20.0
+    },
+    {
+      "text": "豆子會有兩個種類,一種是普通的豆子",
+      "start": 20.0,
+      "end": 23.0
+    }
+  ],
+  "scene_pages": [
+    {
+      "page": 1,
+      "t_start": 1.75,
+      "title": "场景1·SCORE:18",
+      "image_url": "/static/scene/realtime/page_01.png",
+      "summary": "SCORE:18；它在這個隔子世界裡面來進行生活；在世界當中我們有個主角也就是小黃人",
+      "bullets": [
+        "SCORE:18",
+        "它在這個隔子世界裡面來進行生活",
+        "在世界當中我們有個主角也就是小黃人"
+      ],
+      "ocr_text": "SCORE:18",
+      "kind": "scene",
+      "t_end": 13.75
+    },
+    {
+      "page": 2,
+      "t_start": 13.75,
+      "title": "场景2·對它來說目標就是吃更多的豆子",
+      "image_url": "/static/scene/realtime/page_02.png",
+      "summary": "對它來說目標就是吃更多的豆子；會讓它變成一個超級的狀態",
+      "bullets": [
+        "對它來說目標就是吃更多的豆子",
+        "會讓它變成一個超級的狀態"
+      ],
+      "ocr_text": "",
+      "kind": "scene",
+      "t_end": 25.75
+    },
+    {
+      "page": 3,
+      "t_start": 25.75,
+      "title": "场景3·而在這個生活環境當中它會有一…",
+      "image_url": "/static/scene/realtime/page_03.png",
+      "summary": "而在這個生活環境當中它會有一些敵人存在；會讓它變成一個超級的狀態",
+      "bullets": [
+        "而在這個生活環境當中它會有一些敵人存在",
+        "會讓它變成一個超級的狀態"
+      ],
+      "ocr_text": "",
+      "kind": "scene",
+      "t_end": 35.0
+    }
+  ],
+  "cmtei": {
+    "timeline_cues": 10,
+    "asks": [
+      {
+        "question": "这个片段主要在讲什么",
+        "answer": "（CMTEI）在 26–35s · 第3页 相关内容：场景3·而在這個生活環境當中它會有一…；另见：而在這個生活環境當中它會有一些敵人存在 / 對它來說目標就是吃更多的豆子",
+        "sources": [
+          "场景3·而在這個生活環境當中它會有一…",
+          "而在這個生活環境當中它會有一些敵人存在",
+          "對它來說目標就是吃更多的豆子"
+        ],
+        "evidence": [
+          {
+            "node_id": "ocr-2",
+            "modality": "ocr",
+            "t_start": 25.75,
+            "t_end": 35.0,
+            "page": 3,
+            "text": "场景3·而在這個生活環境當中它會有一…",
+            "score": 0.2088,
+            "lex": 0.0379,
+            "temp": 0.0948,
+            "xmodal": 0.5694,
+            "chain": [
+              "[ocr] t=25.8-35.0s page=3 :: 场景3·而在這個生活環境當中它會有一…",
+              "↔ asr(score=0.57) 而在這個生活環境當中它會有一些敵人存在",
+              "↔ asr(score=0.24) 會讓它變成一個超級的狀態"
+            ]
+          },
+          {
+            "node_id": "asr-8",
+            "modality": "asr",
+            "t_start": 29.0,
+            "t_end": 33.0,
+            "page": null,
+            "text": "而在這個生活環境當中它會有一些敵人存在",
+            "score": 0.2082,
+            "lex": 0.0379,
+            "temp": 0.0921,
+            "xmodal": 0.5694,
+            "chain": [
+              "[asr] t=29.0-33.0s :: 而在這個生活環境當中它會有一些敵人存在",
+              "↔ ocr(score=0.57) page=3 场景3·而在這個生活環境當中它會有一…"
+            ]
+          },
+          {
+            "node_id": "asr-4",
+            "modality": "asr",
+            "t_start": 16.0,
+            "t_end": 20.0,
+            "page": null,
+            "text": "對它來說目標就是吃更多的豆子",
+            "score": 0.2027,
+            "lex": 0.0,
+            "temp": 0.1479,
+            "xmodal": 0.5771,
+            "chain": [
+              "[asr] t=16.0-20.0s :: 對它來說目標就是吃更多的豆子",
+              "↔ ocr(score=0.58) page=2 场景2·對它來說目標就是吃更多的豆子"
+            ]
+          }
+        ],
+        "meta": {
+          "retrieval": "cmtei",
+          "fusion_weights": {
+            "lex": 0.5,
+            "temp": 0.2,
+            "xmodal": 0.3
+          },
+          "fusion_weights_after": {
+            "lex": 0.45750297696097336,
+            "temp": 0.19381009136215627,
+            "xmodal": 0.34868693167687037
+          }
+        }
+      },
+      {
+        "question": "画面里出现了哪些文字或信息",
+        "answer": "（CMTEI）在 29–33s 相关内容：而在這個生活環境當中它會有一些敵人存在；另见：對它來說目標就是吃更多的豆子 / 對它來說目標就是吃更多的豆子 ‖ 第2页·场景2·對它來說目標就是吃更多的豆子",
+        "sources": [
+          "而在這個生活環境當中它會有一些敵人存在",
+          "對它來說目標就是吃更多的豆子",
+          "對它來說目標就是吃更多的豆子 ‖ 第2页·场景2·對它來說目標就是吃更多的豆子"
+        ],
+        "evidence": [
+          {
+            "node_id": "asr-8",
+            "modality": "asr",
+            "t_start": 29.0,
+            "t_end": 33.0,
+            "page": null,
+            "text": "而在這個生活環境當中它會有一些敵人存在",
+            "score": 0.2321,
+            "lex": 0.0344,
+            "temp": 0.0921,
+            "xmodal": 0.5694,
+            "chain": [
+              "[asr] t=29.0-33.0s :: 而在這個生活環境當中它會有一些敵人存在",
+              "↔ ocr(score=0.57) page=3 场景3·而在這個生活環境當中它會有一…"
+            ]
+          },
+          {
+            "node_id": "asr-4",
+            "modality": "asr",
+            "t_start": 16.0,
+            "t_end": 20.0,
+            "page": null,
+            "text": "對它來說目標就是吃更多的豆子",
+            "score": 0.2299,
+            "lex": 0.0,
+            "temp": 0.1479,
+            "xmodal": 0.5771,
+            "chain": [
+              "[asr] t=16.0-20.0s :: 對它來說目標就是吃更多的豆子",
+              "↔ ocr(score=0.58) page=2 场景2·對它來說目標就是吃更多的豆子"
+            ]
+          },
+          {
+            "node_id": "fused-asr-4-ocr-1",
+            "modality": "fused",
+            "t_start": 16.0,
+            "t_end": 20.0,
+            "page": 2,
+            "text": "對它來說目標就是吃更多的豆子 ‖ 第2页·场景2·對它來說目標就是吃更多的豆子",
+            "score": 0.2299,
+            "lex": 0.0,
+            "temp": 0.1479,
+            "xmodal": 0.5771,
+            "chain": [
+              "[fused] t=16.0-20.0s page=2 :: 對它來說目標就是吃更多的豆子 ‖ 第2页·场景2·對它來說目標就是吃更多的豆子",
+              "↔ asr(score=0.58) 對它來說目標就是吃更多的豆子",
+              "↔ ocr(score=0.58) page=2 场景2·對它來說目標就是吃更多的豆子"
+            ]
+          }
+        ],
+        "meta": {
+          "retrieval": "cmtei",
+          "fusion_weights": {
+            "lex": 0.45750297696097336,
+            "temp": 0.19381009136215627,
+            "xmodal": 0.34868693167687037
+          },
+          "fusion_weights_after": {
+            "lex": 0.41892732160160995,
+            "temp": 0.188005580472699,
+            "xmodal": 0.39306709792569117
+          }
+        }
+      },
+      {
+        "question": "请概括中间一段的要点",
+        "answer": "（CMTEI）在 16–20s 相关内容：對它來說目標就是吃更多的豆子；另见：场景3·而在這個生活環境當中它會有一… / 而在這個生活環境當中它會有一些敵人存在",
+        "sources": [
+          "對它來說目標就是吃更多的豆子",
+          "场景3·而在這個生活環境當中它會有一…",
+          "而在這個生活環境當中它會有一些敵人存在"
+        ],
+        "evidence": [
+          {
+            "node_id": "asr-4",
+            "modality": "asr",
+            "t_start": 16.0,
+            "t_end": 20.0,
+            "page": null,
+            "text": "對它來說目標就是吃更多的豆子",
+            "score": 0.2738,
+            "lex": 0.0458,
+            "temp": 0.1479,
+            "xmodal": 0.5771,
+            "chain": [
+              "[asr] t=16.0-20.0s :: 對它來說目標就是吃更多的豆子",
+              "↔ ocr(score=0.58) page=2 场景2·對它來說目標就是吃更多的豆子"
+            ]
+          },
+          {
+            "node_id": "ocr-2",
+            "modality": "ocr",
+            "t_start": 25.75,
+            "t_end": 35.0,
+            "page": 3,
+            "text": "场景3·而在這個生活環境當中它會有一…",
+            "score": 0.2734,
+            "lex": 0.0759,
+            "temp": 0.0948,
+            "xmodal": 0.5694,
+            "chain": [
+              "[ocr] t=25.8-35.0s page=3 :: 场景3·而在這個生活環境當中它會有一…",
+              "↔ asr(score=0.57) 而在這個生活環境當中它會有一些敵人存在",
+              "↔ asr(score=0.24) 會讓它變成一個超級的狀態"
+            ]
+          },
+          {
+            "node_id": "asr-8",
+            "modality": "asr",
+            "t_start": 29.0,
+            "t_end": 33.0,
+            "page": null,
+            "text": "而在這個生活環境當中它會有一些敵人存在",
+            "score": 0.2729,
+            "lex": 0.0759,
+            "temp": 0.0921,
+            "xmodal": 0.5694,
+            "chain": [
+              "[asr] t=29.0-33.0s :: 而在這個生活環境當中它會有一些敵人存在",
+              "↔ ocr(score=0.57) page=3 场景3·而在這個生活環境當中它會有一…"
+            ]
+          }
+        ],
+        "meta": {
+          "retrieval": "cmtei",
+          "fusion_weights": {
+            "lex": 0.41892732160160995,
+            "temp": 0.188005580472699,
+            "xmodal": 0.39306709792569117
+          },
+          "fusion_weights_after": {
+            "lex": 0.3816746033932269,
+            "temp": 0.18840186806570908,
+            "xmodal": 0.4299235285410639
+          }
+        }
+      }
+    ]
+  },
+  "note": "场景页=关键帧OCR+字幕抽取式要点，不是原始PPT文件解析"
+}

@@ -15,6 +15,10 @@
 | [ROADMAP_EXEC.md](ROADMAP_EXEC.md) | 全员 | MILE 执行记录 |
 | [ACCEPTANCE_ZHIXUE.md](ACCEPTANCE_ZHIXUE.md) | 全员 | 人工验收报告 |
 | [REPORT_OUTLINE.md](REPORT_OUTLINE.md) | 结项 | 第 2–4 部分填空框架 |
+| [MODEL_SURVEY.md](MODEL_SURVEY.md) | 结项 / 答辩 | **模型选型调研对比表** |
+| [INNOVATION_CMTEI.md](INNOVATION_CMTEI.md) | 结项 / 答辩 | **CMTEI+AEFW 创新点正文** |
+| [TEACHER_PITCH.md](TEACHER_PITCH.md) | 答辩 | **对老师 90 秒话术 + 追问预案** |
+| **[ceqa/OPTIMIZATION_REPORT_2026-11.md](ceqa/OPTIMIZATION_REPORT_2026-11.md)** | **结项 / 答辩 / 评审** | **检索评测优化：页命中、答案抽取、统计分辨率（含负结果）** |
 | [算法公式与架构可视化补充.docx](算法公式与架构可视化补充.docx) | 结项 | 公式表 + 架构/链路/RAG 图 |
 | [report-figures/](report-figures/) | 结项 | PNG 图源（可直接贴 PPT） |
 | [TODO_OWNER.md](TODO_OWNER.md) | 负责人 | P0 待办 |
